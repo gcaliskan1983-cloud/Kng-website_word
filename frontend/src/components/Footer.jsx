@@ -1,0 +1,112 @@
+import React from "react";
+import { Separator } from "./ui/separator";
+
+const Footer = () => {
+  return (
+    <footer className="bg-gray-900 text-white py-12">
+      <div className="container mx-auto px-6">
+        <div className="grid md:grid-cols-4 gap-8 mb-8">
+          {/* Company Info */}
+          <div className="space-y-4">
+            <div className="text-2xl font-bold">
+              <span className="text-[#00d4aa]">K&G</span>
+            </div>
+            <p className="text-sm text-gray-400">
+              Visual Merchandising
+            </p>
+            <p className="text-sm text-gray-400 leading-relaxed">
+              Creating exceptional retail experiences through innovative furniture solutions and design excellence.
+            </p>
+          </div>
+
+          {/* Quick Links */}
+          <div>
+            <h3 className="font-bold text-lg mb-4">Quick Links</h3>
+            <ul className="space-y-2 text-sm">
+              <li>
+                <button
+                  onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
+                  className="text-gray-400 hover:text-[#00d4aa] transition-colors"
+                >
+                  About Us
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => document.getElementById("references")?.scrollIntoView({ behavior: "smooth" })}
+                  className="text-gray-400 hover:text-[#00d4aa] transition-colors"
+                >
+                  References
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
+                  className="text-gray-400 hover:text-[#00d4aa] transition-colors"
+                >
+                  Contact
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={() => document.getElementById("meeting-cube")?.scrollIntoView({ behavior: "smooth" })}
+                  className="text-gray-400 hover:text-[#00d4aa] transition-colors"
+                >
+                  Meeting Cube
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          {/* Services */}
+          <div>
+            <h3 className="font-bold text-lg mb-4">Services</h3>
+            <ul className="space-y-2 text-sm text-gray-400">
+              <li>Shop in Shop</li>
+              <li>Window Display</li>
+              <li>Pop Up Stores</li>
+              <li>Retail Construction</li>
+              <li>3D Rendering</li>
+              <li>Prototype Production</li>
+            </ul>
+          </div>
+
+          {/* Contact Info */}
+          <div>
+            <h3 className="font-bold text-lg mb-4">Contact</h3>
+            <div className="space-y-3 text-sm text-gray-400">
+              <p>
+                <a href="mailto:info@kng.com.tr" className="hover:text-[#00d4aa] transition-colors">
+                  info@kng.com.tr
+                </a>
+              </p>
+              <p>
+                <a href="tel:+902164945545" className="hover:text-[#00d4aa] transition-colors">
+                  (+90) 0 216 494 55 45
+                </a>
+              </p>
+              <p className="leading-relaxed">
+                Merve Mah, Necip Fazil Cd. No:3/1<br />
+                Sancaktepe/Istanbul-Turkey
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <Separator className="bg-gray-800 mb-8" />
+
+        {/* Bottom Bar */}
+        <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-sm text-gray-400">
+          <p>© {new Date().getFullYear()} K&G Visual Merchandising. All rights reserved.</p>
+          <div className="flex space-x-6">
+            <button className="hover:text-[#00d4aa] transition-colors">Privacy Policy</button>
+            <button className="hover:text-[#00d4aa] transition-colors">Terms of Service</button>
+            <button className="hover:text-[#00d4aa] transition-colors">Imprint</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
