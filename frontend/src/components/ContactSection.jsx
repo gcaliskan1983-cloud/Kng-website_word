@@ -8,9 +8,14 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from ".
 import { Checkbox } from "./ui/checkbox";
 import { useToast } from "../hooks/use-toast";
 import { Mail, Phone, MapPin } from "lucide-react";
+import axios from "axios";
+
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
 
 const ContactSection = () => {
   const { toast } = useToast();
+  const [loading, setLoading] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     company: "",
@@ -20,8 +25,9 @@ const ContactSection = () => {
     consent: false,
   });
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    
     if (!formData.consent) {
       toast({
         title: "Privacy Policy Required",
@@ -30,21 +36,43 @@ const ContactSection = () => {
       });
       return;
     }
-    
-    toast({
-      title: "Message Sent!",
-      description: "Thank you for contacting us. We'll get back to you soon.",
-    });
-    
-    // Reset form
-    setFormData({
-      name: "",
-      company: "",
-      email: "",
-      service: "",
-      message: "",
-      consent: false,
-    });
+
+    setLoading(true);
+
+    try {
+      const response = await axios.post(`${API}/contact`, {
+        name: formData.name,
+        company: formData.company,
+        email: formData.email,
+        service: formData.service,
+        message: formData.message,
+      });
+
+      if (response.data.success) {
+        toast({
+          title: "Message Sent!",
+          description: "Thank you for contacting us. We'll get back to you soon.",
+        });
+
+        // Reset form
+        setFormData({
+          name: "",
+          company: "",
+          email: "",
+          service: "",
+          message: "",
+          consent: false,
+        });
+      }
+    } catch (error) {
+      toast({
+        title: "Error",
+        description: error.response?.data?.detail || "Failed to send message. Please try again.",
+        variant: "destructive",
+      });
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -209,8 +237,9 @@ const ContactSection = () => {
                   <Button
                     type="submit"
                     className="w-full bg-[#00d4aa] hover:bg-[#00c199] text-white font-semibold py-6 transition-all duration-300 hover:shadow-lg"
+                    disabled={loading}
                   >
-                    Send Message
+                    {loading ? "Sending..." : "Send Message"}
                   </Button>
                 </form>
               </CardContent>

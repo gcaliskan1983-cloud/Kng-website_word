@@ -10,6 +10,9 @@ from typing import List
 import uuid
 from datetime import datetime, timezone
 
+# Import contact routes
+from routes import contact
+
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
@@ -18,6 +21,9 @@ load_dotenv(ROOT_DIR / '.env')
 mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
+
+# Set database for contact routes
+contact.set_db(db)
 
 # Create the main app without a prefix
 app = FastAPI()
@@ -65,6 +71,9 @@ async def get_status_checks():
             check['timestamp'] = datetime.fromisoformat(check['timestamp'])
     
     return status_checks
+
+# Include contact routes
+api_router.include_router(contact.router, tags=["Contact"])
 
 # Include the router in the main app
 app.include_router(api_router)
