@@ -10,19 +10,25 @@ const HeroSection = () => {
   };
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center bg-[#e8e8e8] overflow-hidden">
-      {/* Background subtle pattern */}
-      <div className="absolute inset-0 opacity-5">
-        <div className="absolute inset-0" style={{
-          backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23000000' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`
-        }}></div>
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      {/* Background Image */}
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{
+          backgroundImage: `url('https://images.unsplash.com/photo-1765009433753-c7462637d21f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwzfHxyZXRhaWwlMjBzdG9yZSUyMGludGVyaW9yfGVufDB8fHx8MTc3MzQxNTM5OHww&ixlib=rb-4.1.0&q=85&w=1920')`
+        }}
+      >
+        {/* Dark overlay for text readability */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70"></div>
       </div>
 
       <div className="container mx-auto px-6 relative z-10">
         <div className="text-center space-y-8 animate-in fade-in duration-1000">
           {/* Main Heading */}
           <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold tracking-tight">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-gray-200 to-gray-300 [-webkit-text-stroke:2px_#333]">
+            <span className="text-white drop-shadow-2xl" style={{
+              textShadow: '2px 2px 4px rgba(0,0,0,0.8), 0 0 20px rgba(0,0,0,0.5)'
+            }}>
               WE SHAPE SPACES
             </span>
           </h1>
