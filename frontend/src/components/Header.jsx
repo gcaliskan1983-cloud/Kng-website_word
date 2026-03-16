@@ -1,16 +1,34 @@
 import React, { useState } from "react";
+import { useNavigate, useLocation } from "react-router-dom";
 import { Menu, X, Linkedin } from "lucide-react";
 import { Button } from "./ui/button";
 
 const Header = ({ scrolled }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const navigate = useNavigate();
+  const location = useLocation();
 
   const scrollToSection = (id) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-      setMobileMenuOpen(false);
+    if (location.pathname !== "/") {
+      navigate("/");
+      setTimeout(() => {
+        const element = document.getElementById(id);
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 100);
+    } else {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
     }
+    setMobileMenuOpen(false);
+  };
+
+  const navigateToReferences = () => {
+    navigate("/references");
+    setMobileMenuOpen(false);
   };
 
   return (
@@ -22,7 +40,7 @@ const Header = ({ scrolled }) => {
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <div className="flex items-center space-x-2">
+          <div className="flex items-center space-x-2 cursor-pointer" onClick={() => navigate("/")}>
             <img 
               src="https://kng-visual.de/wp-content/uploads/2025/03/kng-logo-sw.svg" 
               alt="K&G Visual Merchandising" 
@@ -39,7 +57,7 @@ const Header = ({ scrolled }) => {
               ABOUT US
             </button>
             <button
-              onClick={() => scrollToSection("references")}
+              onClick={navigateToReferences}
               className="text-gray-700 hover:text-[#00d4aa] transition-colors duration-200 font-medium"
             >
               REFERENCES
@@ -83,7 +101,7 @@ const Header = ({ scrolled }) => {
               ABOUT US
             </button>
             <button
-              onClick={() => scrollToSection("references")}
+              onClick={navigateToReferences}
               className="block w-full text-left text-gray-700 hover:text-[#00d4aa] transition-colors duration-200 font-medium py-2"
             >
               REFERENCES
