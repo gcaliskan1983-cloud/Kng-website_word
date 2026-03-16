@@ -9,7 +9,7 @@ const projects = [
     title: "Dior – Elegance on Time.",
     description: "Luxurious spatial concept for temporary brand presence.",
     category: "luxury",
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80",
+    image: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/7dvol3t8_IMG_0988-1024x685.jpg.webp",
   },
   {
     id: 2,
