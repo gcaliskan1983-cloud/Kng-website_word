@@ -1,15 +1,18 @@
 import React from "react";
 
 const brands = [
-  { name: "Lacoste", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Lacoste.svg/200px-Lacoste.svg.png" },
-  { name: "Lindt", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Lindt_Logo.svg/200px-Lindt_Logo.svg.png" },
-  { name: "Ray-Ban", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Ray-Ban_logo.svg/200px-Ray-Ban_logo.svg.png" },
-  { name: "UGG", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/UGG_Australia_logo.svg/200px-UGG_Australia_logo.svg.png" },
-  { name: "Douglas", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Douglas_Logo.svg/200px-Douglas_Logo.svg.png" },
-  { name: "Gant", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Gant_logo.svg/200px-Gant_logo.svg.png" },
-  { name: "Hugo Boss", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/BOSS_logo.svg/200px-BOSS_logo.svg.png" },
-  { name: "Lacoste", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Lacoste.svg/200px-Lacoste.svg.png" },
-  { name: "Lindt", logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Lindt_Logo.svg/200px-Lindt_Logo.svg.png" },
+  { name: "Lacoste", logo: "https://kng-visual.de/wp-content/uploads/2025/03/kng-logo-lacoste.svg" },
+  { name: "Lindt", logo: "https://kng-visual.de/wp-content/uploads/2025/04/Lindt_logo.svg" },
+  { name: "Ray-Ban", logo: "https://kng-visual.de/wp-content/uploads/2025/04/ray-ban.svg" },
+  { name: "UGG", logo: "https://kng-visual.de/wp-content/uploads/2025/04/UGG_logo.svg" },
+  { name: "VfB Stuttgart", logo: "https://kng-visual.de/wp-content/uploads/2025/04/VfB-Stuttgart-Emblem-768x432.png" },
+  { name: "Charlotte Tilbury", logo: "https://kng-visual.de/wp-content/uploads/2025/04/Charlotte_Tilbury_logo.svg" },
+  { name: "Douglas", logo: "https://kng-visual.de/wp-content/uploads/2025/04/Douglas_Logo_06.2018.svg" },
+  { name: "Gant", logo: "https://kng-visual.de/wp-content/uploads/2025/04/Gant_logo.svg" },
+  { name: "Hugo Boss", logo: "https://kng-visual.de/wp-content/uploads/2025/03/kng-hugo-boss.svg" },
+  { name: "Lacoste", logo: "https://kng-visual.de/wp-content/uploads/2025/03/kng-logo-lacoste.svg" },
+  { name: "Lindt", logo: "https://kng-visual.de/wp-content/uploads/2025/04/Lindt_logo.svg" },
+  { name: "Ray-Ban", logo: "https://kng-visual.de/wp-content/uploads/2025/04/ray-ban.svg" },
 ];
 
 const BrandsSection = () => {

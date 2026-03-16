@@ -9,7 +9,7 @@ const projects = [
     title: "Dior – Elegance on Time.",
     description: "Luxurious spatial concept for temporary brand presence.",
     category: "luxury",
-    image: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/7dvol3t8_IMG_0988-1024x685.jpg.webp",
+    image: "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0987.jpg",
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ const projects = [
     title: "UGG – Comfort Redefined.",
     description: "Modern retail display solutions for premium footwear.",
     category: "retail",
-    image: "https://images.unsplash.com/photo-1556906918-e4ac2d5e9148?w=800&q=80",
+    image: "https://kng-visual.de/wp-content/uploads/2025/04/ugg-1024x669.jpeg",
   },
   {
     id: 3,
@@ -25,7 +25,7 @@ const projects = [
     title: "Gant – Timeless Style.",
     description: "Shop-in-shop concept for classic fashion brand.",
     category: "fashion",
-    image: "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=800&q=80",
+    image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
   },
   {
     id: 4,
@@ -33,7 +33,7 @@ const projects = [
     title: "Charlotte Tilbury – Beauty Elevated.",
     description: "Elegant display furniture for cosmetics retail.",
     category: "beauty",
-    image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&q=80",
+    image: "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0990-768x519.jpg",
   },
   {
     id: 5,
@@ -41,7 +41,7 @@ const projects = [
     title: "Lindt – Sweet Experiences.",
     description: "Custom displays for premium chocolate presentation.",
     category: "food",
-    image: "https://images.unsplash.com/photo-1548907040-4baa42d10919?w=800&q=80",
+    image: "https://kng-visual.de/wp-content/uploads/2025/03/lindt7-768x428.jpg",
   },
   {
     id: 6,
@@ -49,7 +49,7 @@ const projects = [
     title: "Hugo Boss – Sophisticated Spaces.",
     description: "Premium retail furniture for luxury fashion.",
     category: "fashion",
-    image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80",
+    image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-bildgallery-4-768x670.jpg",
   },
 ];
 

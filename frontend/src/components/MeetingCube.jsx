@@ -36,7 +36,7 @@ const MeetingCube = () => {
             <div className="relative">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl group">
                 <img
-                  src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800&q=80"
+                  src="https://kng-visual.de/wp-content/uploads/2025/03/kng-meeting-cube-cta.jpg"
                   alt="Meeting Cube"
                   className="w-full h-[400px] object-cover group-hover:scale-105 transition-transform duration-500"
                 />

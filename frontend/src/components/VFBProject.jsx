@@ -21,7 +21,7 @@ const VFBProject = () => {
             {/* Image */}
             <div className="relative rounded-2xl overflow-hidden shadow-2xl group">
               <img
-                src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800&q=80"
+                src="https://kng-visual.de/wp-content/uploads/2025/03/VFB_MB_ARENA-5-e1744614940948-1024x821.jpg"
                 alt="VFB Stuttgart Arena"
                 className="w-full h-[500px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
@@ -68,12 +68,12 @@ const VFBProject = () => {
             </h3>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
               {[
-                "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
-                "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=600&q=80",
-                "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80",
-                "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=600&q=80",
-                "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&q=80",
-                "https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=600&q=80",
+                "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg",
+                "https://kng-visual.de/wp-content/uploads/2025/03/lindt7-768x428.jpg",
+                "https://kng-visual.de/wp-content/uploads/2025/03/kng-bildgallery-4-768x670.jpg",
+                "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
+                "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-3-768x673.jpg",
+                "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0988-1024x685.jpg",
               ].map((img, index) => (
                 <div
                   key={index}
