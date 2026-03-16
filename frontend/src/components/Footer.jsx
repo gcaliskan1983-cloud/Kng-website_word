@@ -8,12 +8,11 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
           {/* Company Info */}
           <div className="space-y-4">
-            <div className="text-2xl font-bold">
-              <span className="text-[#00d4aa]">K&G</span>
-            </div>
-            <p className="text-sm text-gray-400">
-              Visual Merchandising
-            </p>
+            <img 
+              src="https://kng-visual.de/wp-content/uploads/2025/03/kng-logo-weiss.svg" 
+              alt="K&G Visual Merchandising" 
+              className="h-12 w-auto"
+            />
             <p className="text-sm text-gray-400 leading-relaxed">
               Creating exceptional retail experiences through innovative furniture solutions and design excellence.
             </p>

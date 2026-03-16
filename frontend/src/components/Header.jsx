@@ -23,10 +23,11 @@ const Header = ({ scrolled }) => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <div className="flex items-center space-x-2">
-            <div className="text-2xl font-bold text-gray-900">
-              <span className="text-[#00d4aa]">K&G</span>
-              <div className="text-[10px] font-normal tracking-wider">VISUAL MERCHANDISING</div>
-            </div>
+            <img 
+              src="https://kng-visual.de/wp-content/uploads/2025/03/kng-logo-sw.svg" 
+              alt="K&G Visual Merchandising" 
+              className="h-12 w-auto"
+            />
           </div>
 
           {/* Desktop Navigation */}
