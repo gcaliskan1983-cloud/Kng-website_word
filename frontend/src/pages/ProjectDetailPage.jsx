@@ -203,11 +203,11 @@ const projectsData = {
     services: ["Complete Fit-Out", "Custom Furniture", "Project Management", "Fast-Track Installation"],
     images: [
       "https://kng-visual.de/wp-content/uploads/2025/03/VFB_MB_ARENA-5-e1744614940948-1024x821.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/cujkgj9w_stuttgart%201.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/y7l7mqv3_Stuttgart%202.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/yo30k8pi_384b9567-949f-4c82-b5e0-6ecf70d27421.jpg",
       "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg",
       "https://kng-visual.de/wp-content/uploads/2025/03/lindt7-768x428.jpg",
-      "https://kng-visual.de/wp-content/uploads/2025/03/kng-bildgallery-4-768x670.jpg",
-      "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
-      "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-3-768x673.jpg",
     ],
   },
 };
