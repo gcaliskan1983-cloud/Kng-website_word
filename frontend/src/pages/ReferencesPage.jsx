@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useLocation } from "react-router-dom";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import { Card, CardContent } from "../components/ui/card";
@@ -15,6 +15,7 @@ const allProjects = [
     title: "Dior – Elegance on Time",
     description: "Luxurious spatial concept for temporary brand presence with custom furniture and elegant design.",
     category: "Luxury Retail",
+    sector: "retail",
     year: "2024",
     image: "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0987.jpg",
   },
@@ -24,6 +25,7 @@ const allProjects = [
     title: "UGG – Comfort Redefined",
     description: "Modern retail display solutions for premium footwear with integrated seating and natural materials.",
     category: "Fashion Retail",
+    sector: "retail",
     year: "2024",
     image: "https://kng-visual.de/wp-content/uploads/2025/04/ugg-1024x669.jpeg",
   },
@@ -33,6 +35,7 @@ const allProjects = [
     title: "Gant – Timeless Style",
     description: "Shop-in-shop concept for classic fashion brand with modular display systems.",
     category: "Fashion Retail",
+    sector: "retail",
     year: "2024",
     image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
   },
@@ -42,6 +45,7 @@ const allProjects = [
     title: "Charlotte Tilbury – Beauty Elevated",
     description: "Elegant display furniture for cosmetics retail with integrated lighting and mirror elements.",
     category: "Beauty Retail",
+    sector: "retail",
     year: "2024",
     image: "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0990-768x519.jpg",
   },
@@ -51,6 +55,7 @@ const allProjects = [
     title: "Lindt – Sweet Experiences",
     description: "Custom displays for premium chocolate presentation with temperature-controlled cases.",
     category: "Food Retail",
+    sector: "food",
     year: "2024",
     image: "https://kng-visual.de/wp-content/uploads/2025/03/lindt7-768x428.jpg",
   },
@@ -60,6 +65,7 @@ const allProjects = [
     title: "Hugo Boss – Sophisticated Spaces",
     description: "Premium retail furniture for luxury fashion with clean lines and premium materials.",
     category: "Luxury Fashion",
+    sector: "retail",
     year: "2024",
     image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-bildgallery-4-768x670.jpg",
   },
@@ -69,17 +75,27 @@ const allProjects = [
     title: "MHP Arena Renovation",
     description: "Functional and stylish furnishings for player cabins, gastronomy, and broadcasting rooms.",
     category: "Sports & Entertainment",
+    sector: "sports",
     year: "2024",
     image: "https://kng-visual.de/wp-content/uploads/2025/03/VFB_MB_ARENA-5-e1744614940948-1024x821.jpg",
   },
 ];
 
-const categories = ["All", "Luxury Retail", "Fashion Retail", "Beauty Retail", "Food Retail", "Luxury Fashion", "Sports & Entertainment"];
+const sectors = [
+  { id: "all", name: "All Sectors" },
+  { id: "retail", name: "Retail" },
+  { id: "hotel", name: "Hotel & Hospitality" },
+  { id: "commercial", name: "Commercial" },
+  { id: "sports", name: "Sports & Entertainment" },
+  { id: "food", name: "Food & Beverage" },
+  { id: "residential", name: "Residential" },
+];
 
 const ReferencesPage = () => {
   const navigate = useNavigate();
+  const location = useLocation();
   const [scrolled, setScrolled] = useState(false);
-  const [activeFilter, setActiveFilter] = useState("All");
+  const [activeSector, setActiveSector] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
 
   React.useEffect(() => {
@@ -87,16 +103,24 @@ const ReferencesPage = () => {
       setScrolled(window.scrollY > 50);
     };
     window.addEventListener("scroll", handleScroll);
+    
+    // Check if there's a sector parameter in URL
+    const params = new URLSearchParams(location.search);
+    const sectorParam = params.get("sector");
+    if (sectorParam) {
+      setActiveSector(sectorParam);
+    }
+    
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [location]);
 
   const filteredProjects = allProjects.filter((project) => {
-    const matchesCategory = activeFilter === "All" || project.category === activeFilter;
+    const matchesSector = activeSector === "all" || project.sector === activeSector;
     const matchesSearch =
       searchQuery === "" ||
       project.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
       project.description.toLowerCase().includes(searchQuery.toLowerCase());
-    return matchesCategory && matchesSearch;
+    return matchesSector && matchesSearch;
   });
 
   return (
@@ -140,18 +164,18 @@ const ReferencesPage = () => {
 
             {/* Category Filters */}
             <div className="flex flex-wrap justify-center gap-3">
-              {categories.map((category) => (
+              {sectors.map((sector) => (
                 <Button
-                  key={category}
-                  variant={activeFilter === category ? "default" : "outline"}
-                  onClick={() => setActiveFilter(category)}
+                  key={sector.id}
+                  variant={activeSector === sector.id ? "default" : "outline"}
+                  onClick={() => setActiveSector(sector.id)}
                   className={`${
-                    activeFilter === category
+                    activeSector === sector.id
                       ? "bg-[#00d4aa] hover:bg-[#00c199] text-white"
                       : "border-gray-300 hover:border-[#00d4aa] hover:text-[#00d4aa]"
                   } transition-all duration-300`}
                 >
-                  {category}
+                  {sector.name}
                 </Button>
               ))}
             </div>
