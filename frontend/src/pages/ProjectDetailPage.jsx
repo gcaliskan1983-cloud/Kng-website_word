@@ -210,6 +210,32 @@ const projectsData = {
       "https://kng-visual.de/wp-content/uploads/2025/03/lindt7-768x428.jpg",
     ],
   },
+  bullseye: {
+    id: "bullseye",
+    name: "Bullseye Sports Cafe",
+    title: "Bullseye Sports Cafe",
+    subtitle: "Modern Sports Cafe with Dynamic Atmosphere",
+    category: "Food & Beverage",
+    year: "2024",
+    location: "Turkey",
+    description:
+      "Bullseye Sports Cafe combines contemporary design with a vibrant sports atmosphere. We created a dynamic space that serves as both a comfortable cafe and an exciting sports viewing venue. The design incorporates modern furniture, strategic lighting, and flexible layouts to accommodate both casual dining and sports entertainment.",
+    challenge:
+      "Designing a versatile space that functions equally well as a casual cafe during the day and an energetic sports bar during game times, while maintaining comfort and style throughout.",
+    solution:
+      "We implemented flexible furniture arrangements, high-quality audio-visual systems, and mood lighting that can adapt to different times of day. Custom-designed seating areas provide both intimate spaces and communal viewing zones.",
+    results: [
+      "Created a versatile multi-functional space",
+      "Integrated modern AV technology seamlessly",
+      "Designed comfortable seating for extended stays",
+      "Achieved perfect balance of cafe and sports bar atmosphere",
+    ],
+    services: ["Interior Design", "Custom Furniture", "AV Integration", "Lighting Design"],
+    video: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/fngveun7_Sports%20cafe.mp4",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/cujkgj9w_stuttgart%201.jpg",
+    ],
+  },
 };
 
 const ProjectDetailPage = () => {
@@ -278,18 +304,31 @@ const ProjectDetailPage = () => {
         </div>
       </section>
 
-      {/* Main Image */}
+      {/* Main Image or Video */}
       <section className="-mt-16 relative z-10">
         <div className="container mx-auto px-6">
-          <div className="relative rounded-2xl overflow-hidden shadow-2xl group cursor-pointer"
-            onClick={() => setSelectedImage(project.images[0])}>
-            <img
-              src={project.images[0]}
-              alt={project.name}
-              className="w-full h-[600px] object-cover group-hover:scale-105 transition-transform duration-500"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-          </div>
+          {project.video ? (
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl">
+              <video
+                controls
+                className="w-full h-[600px] object-cover"
+                poster={project.images[0]}
+              >
+                <source src={project.video} type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+          ) : (
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl group cursor-pointer"
+              onClick={() => setSelectedImage(project.images[0])}>
+              <img
+                src={project.images[0]}
+                alt={project.name}
+                className="w-full h-[600px] object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+            </div>
+          )}
         </div>
       </section>
 

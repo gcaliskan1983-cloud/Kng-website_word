@@ -6,7 +6,7 @@ import { Card, CardContent } from "../components/ui/card";
 import { Button } from "../components/ui/button";
 import { Badge } from "../components/ui/badge";
 import { Input } from "../components/ui/input";
-import { Search, ArrowRight } from "lucide-react";
+import { Search, ArrowRight, Video } from "lucide-react";
 
 const allProjects = [
   {
@@ -78,6 +78,17 @@ const allProjects = [
     sector: "sports",
     year: "2024",
     image: "https://kng-visual.de/wp-content/uploads/2025/03/VFB_MB_ARENA-5-e1744614940948-1024x821.jpg",
+  },
+  {
+    id: "bullseye",
+    name: "Bullseye Sports Cafe",
+    title: "Bullseye Sports Cafe",
+    description: "Modern sports cafe combining contemporary design with vibrant atmosphere and flexible layouts.",
+    category: "Food & Beverage",
+    sector: "food",
+    year: "2024",
+    image: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/cujkgj9w_stuttgart%201.jpg",
+    hasVideo: true,
   },
 ];
 
@@ -215,6 +226,12 @@ const ReferencesPage = () => {
                       <Badge className="absolute top-4 right-4 bg-[#00d4aa] text-white">
                         {project.category}
                       </Badge>
+                      {project.hasVideo && (
+                        <Badge className="absolute top-4 left-4 bg-red-600 text-white flex items-center gap-1">
+                          <Video size={14} />
+                          Video
+                        </Badge>
+                      )}
                     </div>
                     <CardContent className="p-6 space-y-3">
                       <div className="flex justify-between items-start">
