@@ -232,9 +232,7 @@ const projectsData = {
     ],
     services: ["Interior Design", "Custom Furniture", "AV Integration", "Lighting Design"],
     video: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/fngveun7_Sports%20cafe.mp4",
-    images: [
-      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/cujkgj9w_stuttgart%201.jpg",
-    ],
+    images: [],
   },
 };
 
@@ -311,8 +309,9 @@ const ProjectDetailPage = () => {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl">
               <video
                 controls
+                autoPlay
+                muted
                 className="w-full h-[600px] object-cover"
-                poster={project.images[0]}
               >
                 <source src={project.video} type="video/mp4" />
                 Your browser does not support the video tag.
@@ -420,26 +419,32 @@ const ProjectDetailPage = () => {
         <div className="container mx-auto px-6">
           <div className="max-w-7xl mx-auto">
             <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">Project Gallery</h2>
-            <div className="grid md:grid-cols-3 gap-6">
-              {project.images.map((image, index) => (
-                <div
-                  key={index}
-                  className="relative rounded-xl overflow-hidden shadow-lg group cursor-pointer"
-                  onClick={() => setSelectedImage(image)}
-                >
-                  <img
-                    src={image}
-                    alt={`${project.name} ${index + 1}`}
-                    className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
-                  />
-                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
-                    <span className="text-white font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      View Larger
-                    </span>
+            {project.images && project.images.length > 0 ? (
+              <div className="grid md:grid-cols-3 gap-6">
+                {project.images.map((image, index) => (
+                  <div
+                    key={index}
+                    className="relative rounded-xl overflow-hidden shadow-lg group cursor-pointer"
+                    onClick={() => setSelectedImage(image)}
+                  >
+                    <img
+                      src={image}
+                      alt={`${project.name} ${index + 1}`}
+                      className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                    />
+                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
+                      <span className="text-white font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        View Larger
+                      </span>
+                    </div>
                   </div>
-                </div>
-              ))}
-            </div>
+                ))}
+              </div>
+            ) : (
+              <div className="text-center py-12 bg-gray-50 rounded-xl">
+                <p className="text-gray-600 text-lg">More images coming soon! Contact us to learn more about this project.</p>
+              </div>
+            )}
           </div>
         </div>
       </section>

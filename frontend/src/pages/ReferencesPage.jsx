@@ -87,7 +87,7 @@ const allProjects = [
     category: "Food & Beverage",
     sector: "food",
     year: "2024",
-    image: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/cujkgj9w_stuttgart%201.jpg",
+    image: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80",
     hasVideo: true,
   },
 ];
