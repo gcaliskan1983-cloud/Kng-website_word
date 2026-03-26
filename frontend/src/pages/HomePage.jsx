@@ -2,12 +2,12 @@ import React, { useEffect, useState } from "react";
 import Header from "../components/Header";
 import HeroSection from "../components/HeroSection";
 import IntroSection from "../components/IntroSection";
-import SectorShowcase from "../components/SectorShowcase";
 import PortfolioSection from "../components/PortfolioSection";
 import ServicesSection from "../components/ServicesSection";
 import ProductionDetails from "../components/ProductionDetails";
 import TechnicalCapabilities from "../components/TechnicalCapabilities";
 import VideoShowcase from "../components/VideoShowcase";
+import ProjectsGallery from "../components/ProjectsGallery";
 import VFBProject from "../components/VFBProject";
 import BrandsSection from "../components/BrandsSection";
 import MeetingCube from "../components/MeetingCube";
@@ -29,13 +29,13 @@ const HomePage = () => {
     <div className="min-h-screen bg-[#f5f5f5]">
       <Header scrolled={scrolled} />
       <HeroSection />
-      <SectorShowcase />
       <IntroSection />
       <PortfolioSection />
       <ServicesSection />
       <ProductionDetails />
       <TechnicalCapabilities />
       <VideoShowcase />
+      <ProjectsGallery />
       <VFBProject />
       <BrandsSection />
       <MeetingCube />
