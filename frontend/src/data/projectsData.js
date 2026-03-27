@@ -154,14 +154,19 @@ export const allProjectsData = {
     {
       id: "levazim",
       name: "Levazim",
-      title: "Levazim – Premium Commercial Design",
-      description: "Sophisticated commercial interiors with modern aesthetic.",
+      title: "Levazim – Contemporary Residential Elegance",
+      description: "Modern residential interiors featuring custom wood cabinetry, terrazzo flooring, luxurious bedroom furnishings, and fully-equipped utility spaces with premium Siemens appliances.",
       category: "Commercial",
       sector: "commercial",
       year: "2024",
       location: "Turkey",
-      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
-      images: ["https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg"],
+      image: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/seu48qcu_Levazim1.jpeg",
+      images: [
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/seu48qcu_Levazim1.jpeg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/ow8aj6ly_Levazim2.jpeg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/zpmmsuxb_Levazim3.jpeg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/qxj9oeqt_Levazim4.jpeg",
+      ],
     },
     {
       id: "yoo",
