@@ -50,6 +50,24 @@ export const allProjectsData = {
   // FASHION PROJECTS
   fashion: [
     {
+      id: "dior",
+      name: "Dior",
+      title: "Dior – Luxury Beauty Retail Excellence",
+      description: "Elegant pop-up and retail space featuring curved wooden slat design, artistic installations with signature Toile de Jouy pattern animals, and sophisticated product display solutions for the iconic luxury beauty brand.",
+      category: "Fashion",
+      sector: "fashion",
+      year: "2024",
+      location: "International",
+      image: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/qvw3v337_Dior%201.jpg",
+      images: [
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/qvw3v337_Dior%201.jpg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/m3x60b8o_Dior%202.JPG",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/ddcmi3d4_Dior%203.JPG",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/4l5ejoon_Dior%204.JPG",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/dksya5a5_Dior%205.JPG",
+      ],
+    },
+    {
       id: "gant",
       name: "Gant",
       title: "Gant – Timeless Style",
