@@ -102,7 +102,7 @@ const sectors = [
   { id: "residential", name: "Residential" },
 ];
 
-const ReferencesPage = () => {
+const ProjectsPage = () => {
   const navigate = useNavigate();
   const location = useLocation();
   const [scrolled, setScrolled] = useState(false);
@@ -142,7 +142,7 @@ const ReferencesPage = () => {
       <section className="pt-32 pb-16 bg-gradient-to-br from-gray-900 to-gray-800 text-white">
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Our References</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-6">Our Projects</h1>
             <p className="text-xl text-gray-300 mb-8">
               Discover our portfolio of retail furniture solutions for leading global brands.
               From luxury fashion to sports venues, we create spaces that inspire.
@@ -275,4 +275,4 @@ const ReferencesPage = () => {
   );
 };
 
-export default ReferencesPage;
+export default ProjectsPage;

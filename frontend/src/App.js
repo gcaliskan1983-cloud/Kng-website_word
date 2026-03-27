@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage";
-import ReferencesPage from "./pages/ReferencesPage";
+import ProjectsPage from "./pages/ProjectsPage";
 import ProjectDetailPage from "./pages/ProjectDetailPage";
 import AdminLogin from "./pages/AdminLogin";
 import AdminDashboard from "./pages/AdminDashboard";
@@ -15,7 +15,8 @@ function App() {
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<HomePage />} />
-            <Route path="/references" element={<ReferencesPage />} />
+            <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/references" element={<ProjectsPage />} /> {/* Redirect old URLs */}
             <Route path="/project/:projectId" element={<ProjectDetailPage />} />
             <Route path="/admin/login" element={<AdminLogin />} />
             <Route path="/admin/dashboard" element={<AdminDashboard />} />

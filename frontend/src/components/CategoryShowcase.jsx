@@ -119,7 +119,7 @@ const CategoryShowcase = () => {
 
                   {/* View All Button */}
                   <Link
-                    to={`/references?category=${category.id}`}
+                    to={`/projects?category=${category.id}`}
                     className="mt-6 block w-full text-center bg-gray-900 text-white py-3 rounded-lg font-semibold hover:bg-[#00d4aa] transition-colors duration-300"
                   >
                     View All {category.title} Projects

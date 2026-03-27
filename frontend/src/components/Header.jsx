@@ -26,8 +26,8 @@ const Header = ({ scrolled }) => {
     setMobileMenuOpen(false);
   };
 
-  const navigateToReferences = () => {
-    navigate("/references");
+  const navigateToProjects = () => {
+    navigate("/projects");
     setMobileMenuOpen(false);
   };
 
@@ -57,10 +57,10 @@ const Header = ({ scrolled }) => {
               ABOUT US
             </button>
             <button
-              onClick={navigateToReferences}
+              onClick={navigateToProjects}
               className="text-gray-700 hover:text-[#00d4aa] transition-colors duration-200 font-medium"
             >
-              REFERENCES
+              PROJECTS
             </button>
             <button
               onClick={() => scrollToSection("contact")}
@@ -101,10 +101,10 @@ const Header = ({ scrolled }) => {
               ABOUT US
             </button>
             <button
-              onClick={navigateToReferences}
+              onClick={navigateToProjects}
               className="block w-full text-left text-gray-700 hover:text-[#00d4aa] transition-colors duration-200 font-medium py-2"
             >
-              REFERENCES
+              PROJECTS
             </button>
             <button
               onClick={() => scrollToSection("contact")}

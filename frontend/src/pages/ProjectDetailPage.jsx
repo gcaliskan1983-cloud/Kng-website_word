@@ -276,11 +276,11 @@ const ProjectDetailPage = () => {
         <div className="container mx-auto px-6">
           <Button
             variant="outline"
-            onClick={() => navigate("/references")}
+            onClick={() => navigate("/projects")}
             className="mb-8 text-white border-white hover:bg-white/10"
           >
             <ArrowLeft className="mr-2" size={18} />
-            Back to References
+            Back to Projects
           </Button>
 
           <div className="max-w-4xl">
