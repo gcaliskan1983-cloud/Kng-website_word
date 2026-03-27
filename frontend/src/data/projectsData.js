@@ -85,15 +85,18 @@ export const allProjectsData = {
     {
       id: "hugoboss",
       name: "Hugo Boss",
-      title: "Hugo Boss – Sophisticated Spaces",
-      description: "Premium retail furniture for luxury fashion with clean lines.",
+      title: "Hugo Boss – Sophisticated Retail Excellence",
+      description: "Premium window displays and retail installations for luxury menswear featuring bold geometric branding, seasonal collections, and striking product presentations with modern minimalist aesthetics.",
       category: "Fashion",
       sector: "fashion",
       year: "2024",
       location: "International",
-      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-bildgallery-4-768x670.jpg",
+      image: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/hyb3vvg0_HUgo%20boss.jpeg",
       images: [
-        "https://kng-visual.de/wp-content/uploads/2025/03/kng-bildgallery-4-768x670.jpg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/hyb3vvg0_HUgo%20boss.jpeg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/oh8qjqbt_Hugo%20Boss1.jpeg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/wwwxvaxh_Hugo%20Boss2.jpeg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/5z9xyobf_Hugo%20Boss3.jpeg",
       ],
     },
     {
