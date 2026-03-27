@@ -4,20 +4,22 @@ import { ArrowUp } from "lucide-react";
 const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Video Background */}
+      {/* YouTube Video Background */}
       <div className="absolute inset-0 w-full h-full overflow-hidden">
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
+        <iframe
+          src="https://www.youtube.com/embed/nvkAPgaQr1E?autoplay=1&mute=1&loop=1&playlist=nvkAPgaQr1E&controls=0&showinfo=0&rel=0&modestbranding=1"
           className="absolute min-w-full min-h-full object-cover"
           style={{
+            width: '100vw',
+            height: '100vh',
+            pointerEvents: 'none',
             filter: 'brightness(0.3) contrast(0.7)',
+            transform: 'scale(1.5)',
           }}
-        >
-          <source src="https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/fngveun7_Sports%20cafe.mp4" type="video/mp4" />
-        </video>
+          frameBorder="0"
+          allow="autoplay; encrypted-media"
+          title="K&G Showreel"
+        ></iframe>
         {/* Dark overlay for better text readability */}
         <div className="absolute inset-0 bg-black/40"></div>
       </div>
