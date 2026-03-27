@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import Header from "../components/Header";
 import HeroSection from "../components/HeroSection";
 import IntroSection from "../components/IntroSection";
+import CategoryShowcase from "../components/CategoryShowcase";
 import PortfolioSection from "../components/PortfolioSection";
 import ServicesSection from "../components/ServicesSection";
 import ProductionDetails from "../components/ProductionDetails";
@@ -30,6 +31,7 @@ const HomePage = () => {
       <Header scrolled={scrolled} />
       <HeroSection />
       <IntroSection />
+      <CategoryShowcase />
       <PortfolioSection />
       <ServicesSection />
       <ProductionDetails />
