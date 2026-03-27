@@ -5,15 +5,19 @@ import Footer from "../components/Footer";
 import { Button } from "../components/ui/button";
 import { Card, CardContent } from "../components/ui/card";
 import { Badge } from "../components/ui/badge";
-import { ArrowLeft, Calendar, MapPin, Users } from "lucide-react";
+import { ArrowLeft, Calendar, MapPin, Users, Package, Wrench } from "lucide-react";
 import {
   Dialog,
   DialogContent,
   DialogHeader,
   DialogTitle,
 } from "../components/ui/dialog";
+import { projectDetailsData } from "../data/projectDetailsData";
 
-const projectsData = {
+const projectsData = projectDetailsData;
+
+// Legacy data for backward compatibility (can be removed if all routes updated)
+const legacyProjectsData = {
   dior: {
     id: "dior",
     name: "Dior",
@@ -379,6 +383,42 @@ const ProjectDetailPage = () => {
 
             {/* Sidebar */}
             <div className="space-y-8">
+              {/* Project Brief */}
+              {(project.materials || project.scope) && (
+                <Card className="bg-gradient-to-br from-[#00d4aa]/10 to-[#00a88a]/10 border-[#00d4aa]/20">
+                  <CardContent className="p-8">
+                    <h3 className="text-xl font-bold text-gray-900 mb-6">Project Brief</h3>
+                    <div className="space-y-4">
+                      {project.scope && (
+                        <div>
+                          <div className="flex items-center space-x-2 mb-2">
+                            <Package size={18} className="text-[#00d4aa]" />
+                            <span className="font-semibold text-gray-900">Scope</span>
+                          </div>
+                          <p className="text-sm text-gray-700 leading-relaxed">{project.scope}</p>
+                        </div>
+                      )}
+                      {project.materials && (
+                        <div>
+                          <div className="flex items-center space-x-2 mb-2">
+                            <Wrench size={18} className="text-[#00d4aa]" />
+                            <span className="font-semibold text-gray-900">Key Materials</span>
+                          </div>
+                          <ul className="text-sm text-gray-700 space-y-1">
+                            {project.materials.map((material, idx) => (
+                              <li key={idx} className="flex items-start space-x-2">
+                                <span className="text-[#00d4aa] mt-1">•</span>
+                                <span>{material}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
+                    </div>
+                  </CardContent>
+                </Card>
+              )}
+
               {/* Services */}
               <Card className="bg-white">
                 <CardContent className="p-8">

@@ -88,8 +88,9 @@ const CategoryShowcase = () => {
                   <div className="space-y-4">
                     {/* Show first 3 projects */}
                     {category.projects.slice(0, 3).map((project, idx) => (
-                      <div
+                      <Link
                         key={project.id}
+                        to={`/project/${project.id}`}
                         className="flex items-center space-x-3 text-gray-700 hover:text-[#00d4aa] transition-colors"
                       >
                         <div className="w-16 h-16 rounded-lg overflow-hidden flex-shrink-0">
@@ -105,7 +106,7 @@ const CategoryShowcase = () => {
                             {project.location}
                           </p>
                         </div>
-                      </div>
+                      </Link>
                     ))}
 
                     {/* Show more indicator if there are more than 3 projects */}

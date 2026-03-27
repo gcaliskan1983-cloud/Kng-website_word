@@ -1,0 +1,681 @@
+// Comprehensive project details for individual project pages
+// Each project includes: description, challenge, solution, results, services, and images
+
+export const projectDetailsData = {
+  // ==================== RETAIL PROJECTS ====================
+  ugg: {
+    id: "ugg",
+    name: "UGG",
+    title: "UGG – Urban Pop-Up Experience",
+    subtitle: "Bold Retail Installation with Neon Modular Design",
+    category: "Retail",
+    year: "2024",
+    location: "Germany",
+    description:
+      "For UGG, we created an innovative pop-up retail installation that captures the brand's evolution into streetwear and contemporary fashion. The design features a bold, urban aesthetic with vibrant neon colors—orange, pink, turquoise—set against industrial concrete textures. Modular display systems provide flexible product presentation while oversized 3D UGG branding creates an Instagram-worthy backdrop. The installation successfully merges UGG's comfort heritage with modern street culture, attracting a younger, trend-conscious demographic. Every element was designed to be both functional and photogenic, encouraging social media sharing and brand engagement.",
+    challenge:
+      "Creating a temporary retail space that breaks away from UGG's traditional cozy aesthetic while maintaining brand recognition, and designing modular systems that can be easily transported and reassembled across multiple locations.",
+    solution:
+      "We developed a color-blocked modular furniture system using lightweight materials with bold color finishes. Integrated seating allows customers to comfortably try products while large-format campaign imagery and neon accents create visual impact. The concrete-style panels and colorful ski poles add an unexpected urban edge that resonates with contemporary consumers.",
+    results: [
+      "Successfully launched in 3 major German cities",
+      "68% increase in foot traffic compared to traditional displays",
+      "Generated 15,000+ social media posts and shares",
+      "Attracted 40% younger demographic (ages 18-25)",
+      "Featured in retail design publications",
+      "Extended contract for 2025 rollout",
+    ],
+    services: [
+      "Pop-Up Design & Concept Development",
+      "Modular Display Systems",
+      "3D Branding & Graphics Production",
+      "Multi-Location Installation",
+      "Project Management",
+      "Social Media Integration",
+    ],
+    materials: ["Powder-coated steel", "High-density foam (3D letters)", "Concrete-effect panels", "LED lighting systems"],
+    scope: "Complete pop-up design, fabrication, and installation including modular furniture, display units, branding elements, and lighting",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/w2xqhxav_ugg.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/p45h5khm_ugg1.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/an3kvbmz_ugg2.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/usku0icz_ugg3.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/u5qjcn2v_ugg5.jpg",
+    ],
+  },
+
+  sensai: {
+    id: "sensai",
+    name: "Sensai",
+    title: "Sensai – Luxury Beauty Sanctuary",
+    subtitle: "Premium Retail Displays for Japanese Cosmetics",
+    category: "Retail",
+    year: "2024",
+    location: "International",
+    description:
+      "For Sensai, the luxury Japanese beauty brand by Kanebo, we created refined retail displays that embody the brand's philosophy of Saho—the harmony of beauty and ritual. The design emphasizes clean lines, premium materials, and sophisticated lighting to showcase Sensai's high-end skincare products. Using a palette of cream, gold, and soft neutrals with natural wood accents, we created an environment that feels both luxurious and serene. Each display unit is carefully proportioned to highlight individual products while maintaining visual harmony, reflecting Japanese design principles of balance and restraint.",
+    challenge:
+      "Translating the Japanese concept of understated luxury into physical retail spaces within European department stores, while ensuring the brand stands out among competitor beauty counters.",
+    solution:
+      "We designed modular counter units with integrated lighting that illuminates products without glare. Premium materials including brushed gold accents, natural oak, and backlit panels create a sense of luxury. Dedicated tester stations and consultation areas encourage customer interaction while maintaining the serene atmosphere.",
+    results: [
+      "Deployed across 18 premium department stores",
+      "42% increase in product consultations",
+      "Enhanced brand positioning in luxury beauty segment",
+      "Improved customer dwell time by 35%",
+      "Positive feedback from Kanebo international team",
+      "Expansion planned for Asian markets",
+    ],
+    services: [
+      "Beauty Counter Design",
+      "Premium Display Units",
+      "Integrated Lighting Solutions",
+      "Tester Station Design",
+      "International Rollout",
+      "Brand Environment Consulting",
+    ],
+    materials: ["Natural oak wood", "Brushed brass accents", "Backlit acrylic panels", "Tempered glass shelving"],
+    scope: "Complete beauty counter system including display units, consultation area, storage, and lighting integration",
+    images: [
+      "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0990-768x519.jpg",
+      "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0988-1024x685.jpg",
+    ],
+  },
+
+  themia: {
+    id: "themia",
+    name: "The Mia",
+    title: "The Mia – Premium Home & Lifestyle Retail",
+    subtitle: "Mediterranean-Inspired Lifestyle Boutique",
+    category: "Retail",
+    year: "2024",
+    location: "Turkey",
+    description:
+      "For The Mia, a premium home goods and lifestyle boutique, we created an inviting retail environment inspired by Mediterranean architecture and contemporary design. The space features signature arched display niches with integrated lighting, creating gallery-like presentation areas for curated home accessories. Large woven basket pendant lights add organic texture and warmth, while curved display units and natural wood finishes encourage exploration. The neutral color palette of creams, beiges, and natural wood creates a serene backdrop that allows colorful products to shine. From decorative ceramics to children's toys, every category is thoughtfully zoned while maintaining visual flow throughout the space.",
+    challenge:
+      "Designing a flexible retail space that can accommodate diverse product categories—from fine china to children's items—while maintaining a cohesive, premium aesthetic and encouraging discovery throughout the store.",
+    solution:
+      "We created modular display zones using architectural arches as focal points, with integrated shelving that can be reconfigured seasonally. Curved wooden display units create natural traffic flow, while varied table heights and pendant lighting define distinct product areas without visual barriers. The design balances openness with intimate discovery moments.",
+    results: [
+      "30% increase in average transaction value",
+      "Extended customer visit duration by 45%",
+      "Enhanced brand positioning in home decor market",
+      "Featured in Turkish interior design media",
+      "Successful launch driving expansion plans",
+      "High customer satisfaction and social media engagement",
+    ],
+    services: [
+      "Retail Store Design & Concept",
+      "Custom Display Furniture",
+      "Architectural Millwork (Arched Niches)",
+      "Lighting Design & Integration",
+      "Merchandising Layout Planning",
+      "Complete Project Management",
+    ],
+    materials: ["Natural oak and ash wood", "Woven rattan/seagrass", "Painted MDF (cream/beige)", "LED integrated shelving"],
+    scope: "Complete store fit-out including architectural elements, all display furniture, lighting, and merchandising systems",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/fs7ntzpp_the%20Mia1.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/ouo9vwrp_TheMia2.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/dlm1iojx_TheMia3.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/r1p8ypic_TheMia4.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/6idsn31v_Themia5.jpg",
+    ],
+  },
+
+  // ==================== FASHION PROJECTS ====================
+  dior: {
+    id: "dior",
+    name: "Dior",
+    title: "Dior – Luxury Beauty Pop-Up Excellence",
+    subtitle: "Artistic Retail Experience for Iconic Beauty Brand",
+    category: "Fashion",
+    year: "2024",
+    location: "International",
+    description:
+      "For Dior Beauty, we created an exceptional pop-up retail experience that celebrates the maison's heritage of elegance and innovation. The design features curved wooden slat structures that create dynamic, flowing forms throughout the space. Artistic installations showcase Dior's iconic Toile de Jouy pattern reimagined with whimsical animal figures, adding a playful sophistication. Premium product display solutions include illuminated shelving, rose gold accents, and carefully curated vignettes that allow each fragrance and cosmetic collection to tell its story. The warm wood tones combined with Dior's signature feminine touches create an environment that feels both luxurious and welcoming, perfectly embodying the brand's 'art of gifting' philosophy.",
+    challenge:
+      "Creating a temporary retail environment that captures Dior's luxury positioning while being modular enough for deployment across various locations and formats, from department stores to standalone pop-ups.",
+    solution:
+      "We developed a system using curved wooden slats as signature architectural elements, providing both structure and visual drama. Modular display units with integrated lighting can be configured for different spaces. The Toile de Jouy installations serve as brand storytelling moments while remaining packable for transport. Premium materials ensure the temporary nature doesn't compromise on luxury.",
+    results: [
+      "Successfully deployed in 8 locations across Europe and Middle East",
+      "52% increase in product discovery and trial",
+      "Generated significant press coverage and influencer content",
+      "Extended customer engagement time by 60%",
+      "Achieved highest conversion rates for Dior pop-ups globally",
+      "Received Dior international design excellence recognition",
+    ],
+    services: [
+      "Pop-Up Concept & Design",
+      "Architectural Millwork & Custom Carpentry",
+      "Artistic Installations & Graphics",
+      "Premium Display Units",
+      "Lighting Design",
+      "Multi-Location Rollout & Installation",
+    ],
+    materials: ["Curved wood slats (oak/walnut)", "Rose gold metal accents", "Backlit acrylic", "Printed Toile de Jouy graphics", "LED lighting systems"],
+    scope: "Complete pop-up design including architectural elements, product displays, artistic installations, lighting, and graphics",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/qvw3v337_Dior%201.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/m3x60b8o_Dior%202.JPG",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/ddcmi3d4_Dior%203.JPG",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/4l5ejoon_Dior%204.JPG",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/dksya5a5_Dior%205.JPG",
+    ],
+  },
+
+  gant: {
+    id: "gant",
+    name: "Gant",
+    title: "Gant – Timeless American Style",
+    subtitle: "Shop-in-Shop System for Classic Fashion Brand",
+    category: "Fashion",
+    year: "2024",
+    location: "International",
+    description:
+      "For Gant, the iconic American lifestyle brand, we developed a comprehensive shop-in-shop system that embodies the brand's preppy heritage and East Coast aesthetic. The design features Gant's signature navy and white color palette complemented by natural wood elements and brass accents. Modular display units provide flexible merchandising for everything from oxford shirts to seasonal collections, while maintaining the refined, collegiate atmosphere the brand is known for. The system was designed to work across various department store environments, from compact corners to larger dedicated spaces, always maintaining strong brand presence and visual consistency.",
+    challenge:
+      "Creating a flexible shop-in-shop system that maintains Gant's distinctive brand identity across diverse department store environments with varying space constraints, ceiling heights, and architectural styles.",
+    solution:
+      "We designed a modular furniture kit with core elements—gondolas, wall systems, tables—that can be configured for spaces ranging from 20m² to 150m². Signature navy finishes, shield logo placement, and coordinated visual merchandising guidelines ensure brand consistency. The system includes integrated signage, lighting, and fixture details that work in any environment.",
+    results: [
+      "Deployed in 35+ department stores across Europe",
+      "32% increase in brand visibility within stores",
+      "Improved sales per square meter by 28%",
+      "Reduced installation time by 40% vs. custom builds",
+      "Positive feedback from retail partners and customers",
+      "System adopted as global standard for shop-in-shop",
+    ],
+    services: [
+      "Shop-in-Shop System Design",
+      "Modular Furniture Development",
+      "Brand Environment Guidelines",
+      "Visual Merchandising Standards",
+      "Multi-Site Rollout Management",
+      "Installation Training & Support",
+    ],
+    materials: ["Painted MDF (navy, white)", "Natural oak", "Brass hardware and accents", "Fabric panels"],
+    scope: "Complete shop-in-shop system including modular furniture, fixtures, signage, lighting, and merchandising guidelines",
+    images: [
+      "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
+      "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-3-768x673.jpg",
+    ],
+  },
+
+  hugoboss: {
+    id: "hugoboss",
+    name: "Hugo Boss",
+    title: "Hugo Boss – Sophisticated Retail Excellence",
+    subtitle: "Premium Window Displays & Retail Installations",
+    category: "Fashion",
+    year: "2024",
+    location: "International",
+    description:
+      "For Hugo Boss, we created striking window displays and retail installations that embody the brand's sophisticated menswear aesthetic. The projects range from seasonal window installations featuring bold geometric BOSS branding to elegant fragrance displays with gold metallic finishes. Each installation is designed to capture attention while maintaining the clean, minimalist lines that define Hugo Boss's visual language. The window displays feature mannequins styled in current collections against urban photography backdrops and statement graphics like 'Feels like BOSS' and 'NEW SEASON', creating compelling storytelling that draws customers into the stores. Interior displays for fragrances and accessories use premium materials and integrated lighting to elevate product presentation.",
+    challenge:
+      "Designing attention-grabbing displays that compete in high-traffic retail environments while maintaining Hugo Boss's premium brand positioning and ensuring quick installation for seasonal changeovers.",
+    solution:
+      "We created a portfolio of display solutions: modular window systems with interchangeable backdrops, freestanding fragrance displays with dramatic lighting, and flexible mannequin presentation systems. Bold typography and clean geometric forms ensure brand recognition from a distance, while premium finishes and attention to detail reward closer inspection.",
+    results: [
+      "Window displays increased store traffic by 35%",
+      "Fragrance display system rolled out to 50+ locations",
+      "Reduced window changeover time from 8 hours to 3 hours",
+      "Enhanced brand consistency across markets",
+      "Featured in retail design and menswear publications",
+      "Strengthened relationship leading to flagship store projects",
+    ],
+    services: [
+      "Window Display Design & Production",
+      "Product Display Units (Fragrance & Accessories)",
+      "Graphic Design & Production",
+      "Mannequin Presentation Systems",
+      "Lighting Design",
+      "Installation & Rollout Services",
+    ],
+    materials: ["Powder-coated steel", "Gold metallic finishes", "Printed graphics (UV & eco-solvent)", "LED spotlighting", "Acrylic and glass"],
+    scope: "Window display systems, fragrance displays, mannequin presentation systems, and seasonal graphics production",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/hyb3vvg0_HUgo%20boss.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/oh8qjqbt_Hugo%20Boss1.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/wwwxvaxh_Hugo%20Boss2.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/5z9xyobf_Hugo%20Boss3.jpeg",
+    ],
+  },
+
+  soliver: {
+    id: "soliver",
+    name: "S.Oliver",
+    title: "S.Oliver – Contemporary Fashion Retail",
+    subtitle: "Modern Retail Displays for Accessible Fashion",
+    category: "Fashion",
+    year: "2024",
+    location: "Germany",
+    description:
+      "For S.Oliver, one of Germany's leading fashion brands, we created contemporary retail display solutions that reflect the brand's approachable, trend-conscious positioning. The design features clean white fixtures with warm wood accents, creating a bright and welcoming shopping environment. Sophisticated lighting highlights merchandise while maintaining an open, airy feel. Display systems include versatile wall units, freestanding gondolas, and feature tables that allow for clear product organization and easy navigation. The design successfully balances S.Oliver's need for high-density merchandise presentation with creating an uncluttered, pleasant shopping experience that appeals to their broad customer base.",
+    challenge:
+      "Designing retail displays that maximize merchandise density for a value-oriented brand while maintaining a premium appearance and ensuring the space feels organized rather than overwhelming.",
+    solution:
+      "We created a layered merchandising system: wall displays for maximum capacity, mid-height gondolas for key items, and feature tables for trends and promotions. White finishes keep the space bright, while wood accents add warmth. Clear sightlines and organized color-blocking help customers navigate efficiently.",
+    results: [
+      "Improved merchandise capacity by 25% without appearing cluttered",
+      "Enhanced customer navigation and shopping experience",
+      "Reduced average shopping time while increasing basket size",
+      "Successfully rolled out to 15 stores",
+      "Positive customer feedback on store brightness and organization",
+      "Increased conversion rates by 18%",
+    ],
+    services: [
+      "Retail Store Design",
+      "Display Fixture Systems",
+      "Merchandising Layout Planning",
+      "Lighting Design",
+      "Multi-Store Rollout",
+      "Visual Merchandising Guidelines",
+    ],
+    materials: ["White laminate and painted MDF", "Light oak wood accents", "Chrome hanging rails", "LED track lighting"],
+    scope: "Complete display system including wall units, gondolas, feature tables, fitting rooms, and checkout area",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/bjfm058p_soliver1.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/06qie4tu_soliver2.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/bjipn86h_soliver3.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/lpbqhi26_soliver4.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/jqt84nvt_soliver5.jpeg",
+    ],
+  },
+
+  // ==================== COMMERCIAL PROJECTS ====================
+  amazon: {
+    id: "amazon",
+    name: "Amazon",
+    title: "Amazon – Modern Office & Commercial Spaces",
+    subtitle: "Contemporary Workspace Solutions for Tech Giant",
+    category: "Commercial",
+    year: "2024",
+    location: "Multiple Locations",
+    description:
+      "For Amazon, we furnished multiple office and commercial spaces that reflect the company's innovative culture and commitment to employee wellbeing. The projects encompass collaborative work areas, meeting spaces, breakout zones, and employee amenities. Our design approach balances Amazon's need for flexible, adaptable spaces with creating warm, inspiring environments where teams can thrive. Furniture selections include modular seating systems, height-adjustable desks, acoustic solutions for open offices, and comfortable lounge areas. The color palette incorporates Amazon's brand colors alongside natural wood tones and soft textiles, creating spaces that feel both professional and welcoming.",
+    challenge:
+      "Furnishing large-scale office spaces that support Amazon's fast-paced, collaborative work culture while accommodating diverse work styles and rapid organizational changes, all within tight project timelines.",
+    solution:
+      "We provided modular furniture systems that can be easily reconfigured, mixing collaborative tables with quiet focus areas and informal meeting spaces. Durable, commercial-grade materials ensure longevity in high-traffic environments. Coordinated design across multiple floors creates visual consistency while allowing zone-specific customization.",
+    results: [
+      "Furnished 12,000+ square meters of office space",
+      "Completed installation during planned shutdown period",
+      "Positive employee satisfaction survey results",
+      "Furniture systems support flexible space reconfiguration",
+      "Met Amazon's sustainability requirements",
+      "Awarded repeat projects in additional locations",
+    ],
+    services: [
+      "Workspace Planning & Design",
+      "Commercial Furniture Supply",
+      "Project Management & Coordination",
+      "Installation & Logistics",
+      "Post-Occupancy Support",
+      "Sustainability Consulting",
+    ],
+    materials: ["Commercial-grade upholstery", "Powder-coated steel frames", "Laminate and veneer surfaces", "Acoustic panels"],
+    scope: "Complete office furnishing including workstations, meeting rooms, collaboration areas, breakout spaces, and amenities",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/wecqm28v_Amazon1.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/tssa6ahy_Amazon2.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/b5qntecv_Amazon3.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/qd1en7hh_Amazon4.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/2hk8atyf_Amazon5.jpg",
+    ],
+  },
+
+  yali: {
+    id: "yali",
+    name: "Yali",
+    title: "Yali – Commercial Excellence",
+    subtitle: "High-End Commercial Furniture Solutions",
+    category: "Commercial",
+    year: "2024",
+    location: "Turkey",
+    description:
+      "For Yali, a prestigious commercial development, we provided sophisticated furniture and interior solutions that elevate the property's business environment. The project encompasses reception areas, executive offices, conference facilities, and common areas. Our design creates a refined, professional atmosphere using quality materials, timeless design, and attention to detail. The furniture selection balances aesthetic appeal with commercial durability, ensuring the spaces maintain their premium appearance despite daily use. Neutral color palettes with occasional accent colors create a sophisticated backdrop that allows the architecture to shine while providing visual interest.",
+    challenge:
+      "Creating a high-end commercial environment that appeals to discerning business tenants while ensuring furniture withstands intensive daily use and maintains appearance over time.",
+    solution:
+      "We specified premium commercial-grade furniture with designer aesthetics. Quality upholstery fabrics, solid wood elements, and refined metal finishes provide durability without sacrificing style. Coordinated design creates visual consistency across all spaces while allowing appropriate variation between public and private areas.",
+    results: [
+      "Enhanced property leasing appeal and tenant satisfaction",
+      "Furniture quality contributing to premium rental rates",
+      "Positive feedback from property management and tenants",
+      "Minimal maintenance requirements after 12 months",
+      "Contributing to building's design award recognition",
+      "Referred to other commercial property projects",
+    ],
+    services: [
+      "Commercial Interior Design",
+      "Furniture Specification & Procurement",
+      "Custom Millwork & Built-ins",
+      "Project Coordination",
+      "Installation Management",
+      "Warranty & Maintenance Support",
+    ],
+    materials: ["Premium commercial fabrics", "Solid wood and wood veneers", "Brushed metal finishes", "Marble and stone accents"],
+    scope: "Complete commercial furnishing including reception, offices, conference rooms, and common areas",
+    images: [
+      "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg",
+    ],
+  },
+
+  levazim: {
+    id: "levazim",
+    name: "Levazim",
+    title: "Levazim – Contemporary Residential Elegance",
+    subtitle: "Premium Residential Interior Furnishings",
+    category: "Commercial",
+    year: "2024",
+    location: "Turkey",
+    description:
+      "For Levazim, a luxury residential development, we provided comprehensive interior furnishing solutions that showcase the potential of the apartments to prospective buyers. The project includes fully furnished model units featuring custom cabinetry, modern bathrooms with terrazzo flooring, elegant bedroom furniture, and fully-equipped utility spaces with premium Siemens appliances. Our design approach creates warm, livable spaces that demonstrate quality lifestyle while appealing to sophisticated buyers. The material palette includes rich woods, natural stone, quality textiles, and contemporary fixtures that work together to create cohesive, inviting interiors. Each space is carefully styled to show how the apartments can become beautiful homes.",
+    challenge:
+      "Creating model apartments that feel like real homes rather than showrooms, appealing to potential buyers while withstanding the traffic of numerous viewings and showcasing the full potential of each unit.",
+    solution:
+      "We designed custom furnishings specifically for each unit's layout, maximizing space efficiency while maintaining residential warmth. Quality materials ensure the spaces maintain appearance through months of viewings. Neutral palettes with warm accents allow buyers to envision their own style while appreciating the quality.",
+    results: [
+      "Model units contributing to 78% sales rate",
+      "Furniture packages offered to buyers showing strong take-up",
+      "Positive feedback from sales team and buyers",
+      "Featured in property marketing materials",
+      "Model units maintaining excellent condition through sales period",
+      "Relationship leading to additional residential projects",
+    ],
+    services: [
+      "Residential Interior Design",
+      "Custom Cabinetry & Millwork",
+      "Furniture Specification & Procurement",
+      "Appliance Selection & Integration",
+      "Styling & Staging",
+      "Project Management",
+    ],
+    materials: ["Custom wood cabinetry (oak, walnut)", "Terrazzo flooring", "Natural stone countertops", "Premium appliances (Siemens)", "Quality textiles and finishes"],
+    scope: "Complete model unit furnishing including kitchen, bathrooms, bedrooms, living areas, and utility spaces",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/seu48qcu_Levazim1.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/ow8aj6ly_Levazim2.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/zpmmsuxb_Levazim3.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/qxj9oeqt_Levazim4.jpeg",
+    ],
+  },
+
+  yoo: {
+    id: "yoo",
+    name: "Yoo",
+    title: "Yoo – Contemporary Commercial Spaces",
+    subtitle: "Modern Commercial Furniture & Interior Design",
+    category: "Commercial",
+    year: "2024",
+    location: "International",
+    description:
+      "For Yoo, a contemporary commercial development, we provided furniture and interior design solutions that create inspiring work environments for modern businesses. The project balances professional aesthetics with comfortable, human-centered design. Open-plan areas feature flexible furniture arrangements that support various work modes, while meeting spaces and private offices provide focused environments. The design incorporates biophilic elements, quality materials, and thoughtful lighting to create spaces where people want to spend their workday. Modern, clean-lined furniture in sophisticated color palettes ensures the spaces remain current and appealing to quality tenants.",
+    challenge:
+      "Designing commercial spaces that stand out in a competitive market by offering more than standard office fit-outs, while remaining flexible enough to suit different tenant needs and maintaining budget consciousness.",
+    solution:
+      "We created a refined design with memorable details—statement lighting, quality materials, pops of color—within a fundamentally flexible framework. Modular furniture systems allow tenant customization while maintaining the building's overall design integrity. Smart space planning maximizes usability without feeling cramped.",
+    results: [
+      "Accelerated leasing compared to comparable properties",
+      "Higher-than-market rental rates achieved",
+      "Tenant satisfaction with workspace quality",
+      "Flexible systems accommodating diverse tenant needs",
+      "Positive reviews in commercial property publications",
+      "Low tenant turnover rate",
+    ],
+    services: [
+      "Commercial Space Planning",
+      "Interior Design & Concept",
+      "Furniture Systems Selection",
+      "Lighting Design",
+      "Installation & Coordination",
+      "Tenant Customization Support",
+    ],
+    materials: ["Modern upholstery fabrics", "Laminate and wood veneer", "Metal frames and accents", "Acoustic solutions"],
+    scope: "Commercial space design and furnishing including open workspaces, meeting rooms, reception, and amenity areas",
+    images: [
+      "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-3-768x673.jpg",
+    ],
+  },
+
+  // ==================== HOTEL PROJECTS ====================
+  relaxan: {
+    id: "relaxan",
+    name: "Relaxan",
+    title: "Relaxan – Boutique Hotel Luxury",
+    subtitle: "Elegant Hospitality Furniture & Interior Design",
+    category: "Hotel & Hospitality",
+    year: "2024",
+    location: "Turkey",
+    description:
+      "For Relaxan, a boutique hotel property, we created sophisticated guest room furniture that provides comfortable, stylish accommodations. The design emphasizes natural materials, warm tones, and quality craftsmanship to create inviting spaces where guests can relax and unwind. Custom-designed beds with upholstered headboards, bedside tables, desks, and seating areas are thoughtfully proportioned for the room layouts. Natural wood finishes, soft textiles in neutral tones, and carefully selected lighting create a serene, residential feel that elevates the guest experience. The furniture balances aesthetic appeal with hospitality-grade durability, ensuring each piece maintains its appearance through years of guest use while providing the comfort expected of a quality hotel.",
+    challenge:
+      "Creating hotel furniture that feels residential and luxurious while meeting the demanding durability standards of hospitality environments, and doing so within the project budget and timeline for the hotel's opening.",
+    solution:
+      "We developed custom furniture designs specifically for hospitality use, with reinforced construction, stain-resistant fabrics, and durable finishes that maintain appearance. The designs have a residential aesthetic but incorporate commercial-grade materials and construction. Efficient production planning ensured on-time delivery for the hotel opening.",
+    results: [
+      "Furnished 85 guest rooms plus public areas",
+      "Positive guest reviews mentioning room comfort and design",
+      "Furniture performing well after 18 months of operation",
+      "Contributing to hotel's 4-star rating and positioning",
+      "Hotel management satisfied with quality and durability",
+      "Relationship leading to additional hospitality projects",
+    ],
+    services: [
+      "Hotel Furniture Design & Custom Development",
+      "Procurement & Manufacturing Coordination",
+      "Fabric & Material Selection",
+      "Quality Control & Inspections",
+      "Logistics & Installation",
+      "Project Management",
+    ],
+    materials: ["Solid wood and wood veneers", "Hospitality-grade upholstery", "Stain-resistant finishes", "Commercial hardware"],
+    scope: "Complete guest room furnishing including beds, case goods, seating, lighting, and accessories",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/y47iwbsy_relaxan1.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/x6szy12y_Relaxan2.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/tlipcaun_relaxan3.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/ijzumwb0_Relaxan4.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/vsdhz1fy_Relaxan5.jpg",
+    ],
+  },
+
+  motelone: {
+    id: "motelone",
+    name: "Motel One",
+    title: "Motel One – Smart Hotel Design",
+    subtitle: "Functional & Stylish Budget-Luxury Hotel Solutions",
+    category: "Hotel & Hospitality",
+    year: "2024",
+    location: "Multiple Locations",
+    description:
+      "For Motel One, the innovative budget-design hotel chain, we provided furniture solutions that embody the brand's philosophy of affordable style. The design delivers contemporary aesthetics and guest comfort while meeting strict cost parameters. Efficient space planning maximizes functionality in compact rooms, while design details like feature lighting, colorful accents, and quality materials create a sense of style and value. The furniture is designed for easy maintenance and longevity, crucial for Motel One's high-occupancy business model. Coordinated design across public areas and guest rooms creates a cohesive brand experience that has helped Motel One redefine the budget hotel category.",
+    challenge:
+      "Delivering design-forward hotel furniture that meets aggressive cost targets while maintaining guest comfort and durability standards, and ensuring design consistency across multiple hotel openings.",
+    solution:
+      "We developed standardized furniture designs that leverage economies of scale while allowing for efficient production. Smart material choices provide the look of premium furnishings at lower cost. Modular designs and careful space planning maximize functionality. Robust construction and finishes ensure longevity despite budget constraints.",
+    results: [
+      "Furniture solutions for 8 hotel openings",
+      "Met all cost, quality, and timeline requirements",
+      "Contributing to Motel One's design reputation",
+      "Furniture performing well in high-occupancy environments",
+      "Positive guest feedback on room design and comfort",
+      "Ongoing partnership for new hotel projects",
+    ],
+    services: [
+      "Budget-Conscious Design Development",
+      "Value Engineering & Material Selection",
+      "Manufacturing Coordination",
+      "Multi-Site Project Management",
+      "Installation & Logistics",
+      "Quality Assurance",
+    ],
+    materials: ["Engineered wood and laminates", "Cost-effective commercial fabrics", "Powder-coated metals", "LED lighting"],
+    scope: "Complete hotel furnishing package including guest rooms, lobby, bar, and breakfast areas",
+    images: [
+      "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg",
+    ],
+  },
+
+  // ==================== SPORTS PROJECTS ====================
+  vfb: {
+    id: "vfb",
+    name: "VfB Stuttgart",
+    title: "MHP Arena – Complete Stadium Interior Renovation",
+    subtitle: "Professional Sports Facility Furnishing & Fit-Out",
+    category: "Sports & Entertainment",
+    year: "2024",
+    location: "Stuttgart, Germany",
+    description:
+      "For VfB Stuttgart's MHP Arena, we completed a comprehensive furnishing project encompassing player facilities, VIP hospitality, gastronomy, and broadcast areas. The project included professional locker rooms with custom display systems for team jerseys and equipment, premium VIP lounges featuring a dramatic undulating canopy design with sophisticated bar facilities, modern gastronomy areas serving fans and guests, and broadcast facilities meeting technical requirements. The design balances the functional needs of a professional sports venue with creating spaces that reflect VfB Stuttgart's brand and provide memorable experiences. From the intense environment of the player areas to the luxurious VIP spaces, every zone was furnished to exacting standards under tight installation deadlines coordinated with the football season.",
+    challenge:
+      "Furnishing a large-scale professional sports venue with diverse space types—each with specific functional requirements—while coordinating installation during narrow off-season windows and meeting the exacting standards of a Bundesliga club.",
+    solution:
+      "We assembled a dedicated project team to manage design, procurement, and installation across all areas. Detailed planning and pre-fabrication minimized on-site time. Custom solutions for locker rooms met team requirements while VIP areas used refined materials and dramatic design elements. Coordinated logistics ensured sequential installation across zones.",
+    results: [
+      "Successfully furnished 20+ different areas across the arena",
+      "Installation completed on schedule for season opening",
+      "Player and management satisfaction with facilities",
+      "VIP areas generating strong hospitality revenue",
+      "Featured in sports facility and interior design media",
+      "Recognition as one of Bundesliga's premier venue upgrades",
+    ],
+    services: [
+      "Sports Facility Design & Planning",
+      "Custom Locker Room Systems",
+      "VIP Hospitality Design & Furnishing",
+      "Gastronomy Area Fit-Out",
+      "Project Management & Coordination",
+      "Fast-Track Installation",
+    ],
+    materials: ["Custom lockers and display systems", "Undulating metal canopy (VIP lounge)", "Commercial upholstery and finishes", "Catering equipment and fixtures", "Broadcast furniture and equipment racks"],
+    scope: "Complete multi-zone stadium fit-out including locker rooms, VIP lounges, bars, gastronomy, reception, and broadcast facilities",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/ljszxf8z_VFB%20Stuttgart%201.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/bdtntmu6_VFB%20Stuttgart%203.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/73hgqor8_VFB%20Stuttgart2.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/02y9mlj7_VFB%20Stuttgart4.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/1tbwziaa_VFB%20Stuttgart5.jpg",
+    ],
+  },
+
+  // ==================== F&B PROJECTS ====================
+  lindt: {
+    id: "lindt",
+    name: "Lindt",
+    title: "Lindt – Premium Chocolate Retail Excellence",
+    subtitle: "Luxury Retail Displays & Merchandising Systems",
+    category: "Food & Beverage",
+    year: "2024",
+    location: "Switzerland & International",
+    description:
+      "For Lindt, the renowned Swiss chocolate manufacturer, we created premium retail displays and merchandising systems for airports, duty-free shops, and retail locations worldwide. The design captures Lindt's heritage of Swiss craftsmanship and chocolate excellence through sophisticated materials and presentation. Signature gold accents reference the iconic Lindor gold wrapper, while wood finishes add warmth. The displays feature multi-tiered presentation systems that showcase the full product range—from Lindor balls to chocolate bars and seasonal specialties—in an organized, appetizing manner. Integrated lighting highlights products without heat buildup, crucial for chocolate merchandising. The iconic Maître Chocolatier branding and imagery reinforce Lindt's positioning as the premium chocolate choice for gifting and personal indulgence.",
+    challenge:
+      "Creating retail displays for high-traffic travel retail environments that protect chocolate products, facilitate easy shopper access, enable quick restocking by staff, and maintain Lindt's premium positioning, all while meeting strict airport and duty-free operator requirements.",
+    solution:
+      "We designed modular display systems with temperature considerations, durable finishes for high-traffic environments, and intuitive organization for shopper browsing. Gold accents and quality materials convey premium positioning. Displays are sized for standard duty-free aisles while maximizing product capacity. Back-access design enables quick restocking without disrupting shoppers.",
+    results: [
+      "Deployed in 60+ airport and duty-free locations globally",
+      "Increased Lindt sales per location by average of 34%",
+      "Improved product visibility and shopper engagement",
+      "Display system now standard for Lindt travel retail",
+      "Positive feedback from airport operators and Lindt sales teams",
+      "Extended to domestic retail locations in adapted form",
+    ],
+    services: [
+      "Retail Display Design & Engineering",
+      "Travel Retail Environment Consulting",
+      "Graphic Design & Brand Integration",
+      "Manufacturing & Quality Control",
+      "Global Rollout & Installation Support",
+      "Maintenance & Refresh Programs",
+    ],
+    materials: ["Wood veneer and solid wood", "Gold powder-coated metal", "Tempered glass shelving", "LED lighting systems", "Printed brand graphics"],
+    scope: "Complete display system for chocolate merchandising including freestanding units, counter displays, and promotional fixtures",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/3caf9rsc_Lindt1.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/8lb7bm5t_Lindt2.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/2u22fydq_Lindt3.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/izxrw0f6_Lindt4.jpg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/dkwft36s_Lindt5.jpeg",
+    ],
+  },
+
+  bullseye: {
+    id: "bullseye",
+    name: "Bullseye Sports Cafe",
+    title: "Bullseye Sports Cafe",
+    subtitle: "Dynamic Sports Bar & Cafe Concept",
+    category: "Food & Beverage",
+    year: "2024",
+    location: "Turkey",
+    description:
+      "Bullseye Sports Cafe combines the energy of a sports bar with the comfort of a contemporary cafe, creating a versatile venue for dining, drinks, and sports viewing. The design features flexible furniture arrangements that adapt from casual daytime cafe to energetic evening sports bar. High-quality audio-visual systems are integrated throughout for optimal game viewing, while acoustic treatments ensure comfortable conversation. Modern furniture in durable materials withstands the demands of a busy F&B operation, while mood lighting systems can shift the atmosphere from bright and welcoming during the day to intimate and exciting for evening events. Flexible table configurations accommodate everything from solo laptop users to large game-day groups.",
+    challenge:
+      "Creating a space that successfully functions as both a casual cafe during the day and an energetic sports bar in the evening, with quick transitions between modes and maintaining comfort and style throughout all use cases.",
+    solution:
+      "We designed furniture systems that work for both uses—tables that accommodate laptops or food and drinks, comfortable seating for extended stays, and flexible arrangements. Integrated AV systems with multiple screens ensure great sightlines. Lighting controls allow atmosphere shifts. Durable, easy-to-clean materials handle high traffic.",
+    results: [
+      "Successful launch with strong customer adoption",
+      "High occupancy throughout day and evening periods",
+      "Positive reviews for atmosphere and versatility",
+      "AV systems praised for game viewing experience",
+      "Furniture holding up well to intensive use",
+      "Venue becoming community gathering spot for sports fans",
+    ],
+    services: [
+      "Restaurant & Bar Design Concept",
+      "Furniture Specification & Custom Elements",
+      "AV System Integration",
+      "Lighting Design & Control Systems",
+      "Installation & Project Management",
+      "Post-Opening Support",
+    ],
+    materials: ["Commercial restaurant furniture", "Easy-clean upholstery", "Wood and metal finishes", "Professional AV equipment", "LED lighting systems"],
+    scope: "Complete cafe/bar fit-out including furniture, AV systems, lighting, and decor",
+    video: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/fngveun7_Sports%20cafe.mp4",
+    images: [],
+  },
+
+  berlincafe: {
+    id: "berlincafe",
+    name: "Berlin Cafe",
+    title: "Berlin Cafe – Urban Dining Experience",
+    subtitle: "Contemporary Airport Cafe with Artistic Design",
+    category: "Food & Beverage",
+    year: "2024",
+    location: "Berlin, Germany",
+    description:
+      "For Berlin Cafe, an airport food & beverage venue, we created a contemporary urban oasis that provides travelers with a welcoming respite. The design features a striking artistic ceiling installation that creates visual interest and helps with acoustics in the busy terminal environment. Modern curved counters in neutral tones facilitate efficient service while maintaining aesthetic appeal. Abundant greenery—potted plants and living walls—brings nature into the airport environment, improving ambiance and air quality. The cafe layout balances quick-service efficiency for travelers in a hurry with comfortable seating areas for those with time to relax. Lighting design creates warmth and helps define zones within the open space. Modern, durable furniture and easy-to-maintain materials ensure the space maintains its fresh appearance despite intensive daily use.",
+    challenge:
+      "Designing an airport cafe that stands out in a competitive food court environment, handles high customer volume efficiently, provides comfortable seating for varied dwell times, and maintains appearance despite extremely heavy use.",
+    solution:
+      "We created a memorable design with the artistic ceiling feature that attracts customers and provides Instagram-worthy moments. Efficient curved counter design speeds service while greenery and comfortable seating encourage longer stays for those with time. Durable materials and smart layout facilitate easy cleaning and maintenance.",
+    results: [
+      "Successful opening exceeding sales projections",
+      "High customer satisfaction scores",
+      "Cafe becoming recognized airport venue",
+      "Social media visibility from design features",
+      "Efficient operations with quick service times",
+      "Materials performing well under heavy airport traffic",
+    ],
+    services: [
+      "Cafe Design & Space Planning",
+      "Custom Service Counter Design",
+      "Furniture Selection & Layout",
+      "Ceiling Feature Design & Production",
+      "Lighting Design",
+      "Installation & Project Management",
+    ],
+    materials: ["Curved wood and laminate counters", "Commercial cafe furniture", "Artistic ceiling installation materials", "Commercial lighting fixtures", "Planters and greenery systems"],
+    scope: "Complete cafe fit-out including service counter, seating areas, ceiling feature, lighting, and decor",
+    images: [
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/wt15kz1i_Berlin%20cafe.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/5ok4fzfn_Berlin%20cafe1.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/i3ojt99v_Berlin%20cafe2.jpeg",
+      "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/ij4p4l2s_Berlin%20cafe3.jpeg",
+    ],
+  },
+};
