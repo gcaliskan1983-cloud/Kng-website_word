@@ -203,45 +203,51 @@ const ProjectsPage = () => {
                 <p className="text-gray-600 text-xl">No projects found matching your criteria.</p>
               </div>
             ) : (
-              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <div className="space-y-6">
                 {filteredProjects.map((project, index) => (
                   <Card
                     key={project.id}
-                    className="bg-white hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-0 overflow-hidden group cursor-pointer"
+                    className="bg-white hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden group cursor-pointer"
                     onClick={() => navigate(`/project/${project.id}`)}
                     style={{ animationDelay: `${index * 100}ms` }}
                   >
-                    <div className="relative overflow-hidden">
-                      <img
-                        src={project.image}
-                        alt={project.name}
-                        className="w-full h-72 object-cover group-hover:scale-110 transition-transform duration-500"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
-                        <Button className="bg-white text-gray-900 hover:bg-gray-100">
-                          View Project
-                          <ArrowRight className="ml-2" size={18} />
-                        </Button>
-                      </div>
-                      <Badge className="absolute top-4 right-4 bg-[#00d4aa] text-white">
-                        {project.category}
-                      </Badge>
-                      {project.hasVideo && (
-                        <Badge className="absolute top-4 left-4 bg-red-600 text-white flex items-center gap-1">
-                          <Video size={14} />
-                          Video
+                    <div className="flex flex-col md:flex-row">
+                      {/* Image on the side */}
+                      <div className="relative overflow-hidden md:w-96 flex-shrink-0">
+                        <img
+                          src={project.image}
+                          alt={project.name}
+                          className="w-full h-64 md:h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <Badge className="absolute top-4 right-4 bg-[#00d4aa] text-white">
+                          {project.category}
                         </Badge>
-                      )}
-                    </div>
-                    <CardContent className="p-6 space-y-3">
-                      <div className="flex justify-between items-start">
-                        <h3 className="text-xl font-bold text-gray-900 group-hover:text-[#00d4aa] transition-colors duration-300">
-                          {project.title}
-                        </h3>
-                        <span className="text-sm text-gray-500">{project.year}</span>
+                        {project.hasVideo && (
+                          <Badge className="absolute top-4 left-4 bg-red-600 text-white flex items-center gap-1">
+                            <Video size={14} />
+                            Video
+                          </Badge>
+                        )}
                       </div>
-                      <p className="text-gray-700 text-sm leading-relaxed">{project.description}</p>
-                    </CardContent>
+                      
+                      {/* Content on the side */}
+                      <CardContent className="p-8 flex-1 flex flex-col justify-center">
+                        <div className="space-y-4">
+                          <div className="flex justify-between items-start">
+                            <h3 className="text-2xl font-bold text-gray-900 group-hover:text-[#00d4aa] transition-colors duration-300">
+                              {project.title}
+                            </h3>
+                            <span className="text-sm text-gray-500 ml-4">{project.year}</span>
+                          </div>
+                          <p className="text-gray-700 leading-relaxed line-clamp-3">{project.description}</p>
+                          <Button className="bg-gray-900 hover:bg-[#00d4aa] text-white mt-4 w-fit">
+                            View Project Details
+                            <ArrowRight className="ml-2" size={18} />
+                          </Button>
+                        </div>
+                      </CardContent>
+                    </div>
                   </Card>
                 ))}
               </div>

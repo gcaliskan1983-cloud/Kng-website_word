@@ -8,42 +8,42 @@ const CategoryShowcase = () => {
       id: "retail",
       title: "Retail",
       description: "Premium retail displays and furniture solutions",
-      color: "bg-gradient-to-br from-blue-500 to-blue-600",
+      color: "bg-gradient-to-br from-[#00d4aa] to-[#00c199]", // Consistent K&G color
       projects: allProjectsData.retail,
     },
     {
       id: "hotel",
       title: "Hotel",
       description: "Luxury hospitality furniture and interiors",
-      color: "bg-gradient-to-br from-purple-500 to-purple-600",
+      color: "bg-gradient-to-br from-[#00d4aa] to-[#00c199]", // Consistent K&G color
       projects: allProjectsData.hotel,
     },
     {
       id: "commercial",
       title: "Commercial",
       description: "Modern office and commercial spaces",
-      color: "bg-gradient-to-br from-green-500 to-green-600",
+      color: "bg-gradient-to-br from-[#00d4aa] to-[#00c199]", // Consistent K&G color
       projects: allProjectsData.commercial,
     },
     {
       id: "fashion",
       title: "Fashion",
       description: "Sophisticated fashion retail environments",
-      color: "bg-gradient-to-br from-pink-500 to-pink-600",
+      color: "bg-gradient-to-br from-[#00d4aa] to-[#00c199]", // Consistent K&G color
       projects: allProjectsData.fashion,
     },
     {
       id: "sports",
       title: "Sports",
       description: "Dynamic sports and entertainment venues",
-      color: "bg-gradient-to-br from-orange-500 to-orange-600",
+      color: "bg-gradient-to-br from-[#00d4aa] to-[#00c199]", // Consistent K&G color
       projects: allProjectsData.sports,
     },
     {
       id: "fb",
       title: "F&B",
       description: "Inviting food & beverage experiences",
-      color: "bg-gradient-to-br from-red-500 to-red-600",
+      color: "bg-gradient-to-br from-[#00d4aa] to-[#00c199]", // Consistent K&G color
       projects: allProjectsData.fb,
     },
   ];
@@ -67,7 +67,7 @@ const CategoryShowcase = () => {
             {categories.map((category) => (
               <div
                 key={category.id}
-                className="group relative bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2"
+                className="group relative bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 flex flex-col h-full"
               >
                 {/* Category Header with Color */}
                 <div className={`${category.color} p-8 text-white relative`}>
@@ -84,8 +84,8 @@ const CategoryShowcase = () => {
                 </div>
 
                 {/* Projects Preview */}
-                <div className="p-6">
-                  <div className="space-y-4">
+                <div className="p-6 flex-1 flex flex-col">
+                  <div className="space-y-4 flex-1">
                     {/* Show first 3 projects */}
                     {category.projects.slice(0, 3).map((project, idx) => (
                       <Link
@@ -93,7 +93,7 @@ const CategoryShowcase = () => {
                         to={`/project/${project.id}`}
                         className="flex items-center space-x-3 text-gray-700 hover:text-[#00d4aa] transition-colors"
                       >
-                        <div className="w-16 h-16 rounded-lg overflow-hidden flex-shrink-0">
+                        <div className="w-16 h-16 rounded-lg overflow-hidden flex-shrink-0 bg-gray-100">
                           <img
                             src={project.image}
                             alt={project.name}
@@ -117,7 +117,7 @@ const CategoryShowcase = () => {
                     )}
                   </div>
 
-                  {/* View All Button */}
+                  {/* View All Button - Always at bottom */}
                   <Link
                     to={`/projects?category=${category.id}`}
                     className="mt-6 block w-full text-center bg-gray-900 text-white py-3 rounded-lg font-semibold hover:bg-[#00d4aa] transition-colors duration-300"
