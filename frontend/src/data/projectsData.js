@@ -1,0 +1,260 @@
+// Complete project data organized by category
+
+export const allProjectsData = {
+  // RETAIL PROJECTS
+  retail: [
+    {
+      id: "ugg",
+      name: "UGG",
+      title: "UGG – Comfort Redefined",
+      description: "Modern retail display solutions for premium footwear with integrated seating.",
+      category: "Retail",
+      sector: "retail",
+      year: "2024",
+      location: "Germany",
+      image: "https://kng-visual.de/wp-content/uploads/2025/04/ugg-1024x669.jpeg",
+      images: [
+        "https://kng-visual.de/wp-content/uploads/2025/04/ugg-1024x669.jpeg",
+        "https://kng-visual.de/wp-content/uploads/2025/03/ugg3-1024x682.jpeg",
+      ],
+    },
+    {
+      id: "sensai",
+      name: "Sensai",
+      title: "Sensai – Luxury Beauty Retail",
+      description: "Premium retail displays for luxury cosmetics brand.",
+      category: "Retail",
+      sector: "retail",
+      year: "2024",
+      location: "International",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0990-768x519.jpg",
+      images: [
+        "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0990-768x519.jpg",
+        "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0988-1024x685.jpg",
+      ],
+    },
+    {
+      id: "themia",
+      name: "The Mia",
+      title: "The Mia – Modern Retail Space",
+      description: "Contemporary retail environment with elegant design solutions.",
+      category: "Retail",
+      sector: "retail",
+      year: "2024",
+      location: "Turkey",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0987.jpg",
+      images: ["https://kng-visual.de/wp-content/uploads/2025/03/IMG_0987.jpg"],
+    },
+  ],
+
+  // FASHION PROJECTS
+  fashion: [
+    {
+      id: "gant",
+      name: "Gant",
+      title: "Gant – Timeless Style",
+      description: "Shop-in-shop concept for classic fashion brand with modular systems.",
+      category: "Fashion",
+      sector: "fashion",
+      year: "2024",
+      location: "International",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
+      images: [
+        "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
+        "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-3-768x673.jpg",
+      ],
+    },
+    {
+      id: "hugoboss",
+      name: "Hugo Boss",
+      title: "Hugo Boss – Sophisticated Spaces",
+      description: "Premium retail furniture for luxury fashion with clean lines.",
+      category: "Fashion",
+      sector: "fashion",
+      year: "2024",
+      location: "International",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-bildgallery-4-768x670.jpg",
+      images: [
+        "https://kng-visual.de/wp-content/uploads/2025/03/kng-bildgallery-4-768x670.jpg",
+      ],
+    },
+    {
+      id: "soliver",
+      name: "S.Oliver",
+      title: "S.Oliver – Contemporary Fashion Retail",
+      description: "Modern retail displays for contemporary fashion brand.",
+      category: "Fashion",
+      sector: "fashion",
+      year: "2024",
+      location: "Germany",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg",
+      images: ["https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg"],
+    },
+  ],
+
+  // COMMERCIAL PROJECTS
+  commercial: [
+    {
+      id: "amazon",
+      name: "Amazon",
+      title: "Amazon – Modern Office & Commercial Spaces",
+      description: "Contemporary office furniture and commercial interior design solutions.",
+      category: "Commercial",
+      sector: "commercial",
+      year: "2024",
+      location: "Multiple Locations",
+      image: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/wecqm28v_Amazon1.jpg",
+      images: [
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/wecqm28v_Amazon1.jpg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/tssa6ahy_Amazon2.jpg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/b5qntecv_Amazon3.jpg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/qd1en7hh_Amazon4.jpg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/2hk8atyf_Amazon5.jpg",
+      ],
+    },
+    {
+      id: "yali",
+      name: "Yali",
+      title: "Yali – Commercial Excellence",
+      description: "High-end commercial furniture solutions for business environments.",
+      category: "Commercial",
+      sector: "commercial",
+      year: "2024",
+      location: "Turkey",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg",
+      images: ["https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg"],
+    },
+    {
+      id: "levazim",
+      name: "Levazim",
+      title: "Levazim – Premium Commercial Design",
+      description: "Sophisticated commercial interiors with modern aesthetic.",
+      category: "Commercial",
+      sector: "commercial",
+      year: "2024",
+      location: "Turkey",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
+      images: ["https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg"],
+    },
+    {
+      id: "yoo",
+      name: "Yoo",
+      title: "Yoo – Contemporary Commercial Spaces",
+      description: "Modern commercial furniture and interior design.",
+      category: "Commercial",
+      sector: "commercial",
+      year: "2024",
+      location: "International",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-3-768x673.jpg",
+      images: ["https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-3-768x673.jpg"],
+    },
+  ],
+
+  // HOTEL PROJECTS
+  hotel: [
+    {
+      id: "relaxan",
+      name: "Relaxan",
+      title: "Relaxan – Boutique Hotel Luxury",
+      description: "Elegant hotel furniture creating comfortable and stylish guest experiences.",
+      category: "Hotel & Hospitality",
+      sector: "hotel",
+      year: "2024",
+      location: "Turkey",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-meeting-cube-cta.jpg",
+      images: ["https://kng-visual.de/wp-content/uploads/2025/03/kng-meeting-cube-cta.jpg"],
+    },
+    {
+      id: "motelone",
+      name: "Motel One",
+      title: "Motel One – Smart Hotel Design",
+      description: "Functional and stylish furniture solutions for modern budget-luxury hotels.",
+      category: "Hotel & Hospitality",
+      sector: "hotel",
+      year: "2024",
+      location: "Multiple Locations",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg",
+      images: ["https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg"],
+    },
+  ],
+
+  // SPORTS PROJECTS
+  sports: [
+    {
+      id: "vfb",
+      name: "VfB Stuttgart",
+      title: "MHP Arena Renovation",
+      description: "Complete furnishing for player cabins, gastronomy, and VIP areas.",
+      category: "Sports & Entertainment",
+      sector: "sports",
+      year: "2024",
+      location: "Stuttgart, Germany",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/VFB_MB_ARENA-5-e1744614940948-1024x821.jpg",
+      images: [
+        "https://kng-visual.de/wp-content/uploads/2025/03/VFB_MB_ARENA-5-e1744614940948-1024x821.jpg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/cujkgj9w_stuttgart%201.jpg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/y7l7mqv3_Stuttgart%202.jpg",
+        "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/yo30k8pi_384b9567-949f-4c82-b5e0-6ecf70d27421.jpg",
+      ],
+    },
+  ],
+
+  // F&B PROJECTS
+  fb: [
+    {
+      id: "lindt",
+      name: "Lindt",
+      title: "Lindt – Sweet Experiences",
+      description: "Custom displays for premium chocolate presentation with elegant design.",
+      category: "Food & Beverage",
+      sector: "fb",
+      year: "2024",
+      location: "Switzerland & International",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/lindt7-768x428.jpg",
+      images: ["https://kng-visual.de/wp-content/uploads/2025/03/lindt7-768x428.jpg"],
+    },
+    {
+      id: "bullseye",
+      name: "Bullseye Sports Cafe",
+      title: "Bullseye Sports Cafe",
+      description: "Modern sports cafe with dynamic atmosphere and flexible layouts.",
+      category: "Food & Beverage",
+      sector: "fb",
+      year: "2024",
+      location: "Turkey",
+      image: "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80",
+      video: "https://customer-assets.emergentagent.com/job_kng-enhanced-version/artifacts/fngveun7_Sports%20cafe.mp4",
+      hasVideo: true,
+      images: [],
+    },
+    {
+      id: "berlincafe",
+      name: "Berlin Cafe",
+      title: "Berlin Cafe – Urban Dining Experience",
+      description: "Contemporary cafe design with modern furniture and inviting atmosphere.",
+      category: "Food & Beverage",
+      sector: "fb",
+      year: "2024",
+      location: "Berlin, Germany",
+      image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg",
+      images: ["https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-2-768x669.jpg"],
+    },
+  ],
+};
+
+// Flatten all projects for search/filter
+export const getAllProjects = () => {
+  return [
+    ...allProjectsData.retail,
+    ...allProjectsData.fashion,
+    ...allProjectsData.commercial,
+    ...allProjectsData.hotel,
+    ...allProjectsData.sports,
+    ...allProjectsData.fb,
+  ];
+};
+
+// Get projects by category
+export const getProjectsByCategory = (category) => {
+  return allProjectsData[category] || [];
+};
