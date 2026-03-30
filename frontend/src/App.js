@@ -4,6 +4,9 @@ import ProjectsPage from "./pages/ProjectsPage";
 import ProjectDetailPage from "./pages/ProjectDetailPage";
 import AdminLogin from "./pages/AdminLogin";
 import AdminDashboard from "./pages/AdminDashboard";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import Imprint from "./pages/Imprint";
+import Disclaimer from "./pages/Disclaimer";
 import { AdminAuthProvider } from "./contexts/AdminAuthContext";
 import { Toaster } from "./components/ui/toaster";
 import "./App.css";
@@ -20,6 +23,9 @@ function App() {
             <Route path="/project/:projectId" element={<ProjectDetailPage />} />
             <Route path="/admin/login" element={<AdminLogin />} />
             <Route path="/admin/dashboard" element={<AdminDashboard />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/imprint" element={<Imprint />} />
+            <Route path="/disclaimer" element={<Disclaimer />} />
           </Routes>
         </BrowserRouter>
         <Toaster />

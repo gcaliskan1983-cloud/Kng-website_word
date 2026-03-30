@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { Separator } from "./ui/separator";
 
 const Footer = () => {
@@ -98,9 +99,9 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-sm text-gray-400">
           <p>© {new Date().getFullYear()} K&G Visual Merchandising. All rights reserved.</p>
           <div className="flex space-x-6">
-            <button className="hover:text-[#00d4aa] transition-colors">Privacy Policy</button>
-            <button className="hover:text-[#00d4aa] transition-colors">Terms of Service</button>
-            <button className="hover:text-[#00d4aa] transition-colors">Imprint</button>
+            <Link to="/privacy-policy" className="hover:text-[#00d4aa] transition-colors">Privacy Policy</Link>
+            <Link to="/imprint" className="hover:text-[#00d4aa] transition-colors">Imprint</Link>
+            <Link to="/disclaimer" className="hover:text-[#00d4aa] transition-colors">Disclaimer</Link>
           </div>
         </div>
       </div>
