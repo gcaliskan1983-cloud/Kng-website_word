@@ -91,7 +91,6 @@ export const allProjectsData = {
       image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
       images: [
         "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
-        "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-3-768x673.jpg",
       ],
     },
     {
