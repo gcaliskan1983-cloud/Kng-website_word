@@ -1,8 +1,28 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate, useLocation } from "react-router-dom";
 import { Separator } from "./ui/separator";
 
 const Footer = () => {
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  const scrollToSection = (id) => {
+    if (location.pathname !== "/") {
+      navigate("/");
+      setTimeout(() => {
+        const element = document.getElementById(id);
+        if (element) {
+          element.scrollIntoView({ behavior: "smooth" });
+        }
+      }, 300);
+    } else {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  };
+
   return (
     <footer className="bg-gray-900 text-white py-12">
       <div className="container mx-auto px-6">
@@ -12,7 +32,8 @@ const Footer = () => {
             <img 
               src="https://kng-visual.de/wp-content/uploads/2025/03/kng-logo-weiss.svg" 
               alt="K&G Visual Merchandising" 
-              className="h-12 w-auto"
+              className="h-12 w-auto cursor-pointer"
+              onClick={() => navigate("/")}
             />
             <p className="text-sm text-gray-400 leading-relaxed">
               Creating exceptional retail experiences through innovative furniture solutions and design excellence.
@@ -25,23 +46,23 @@ const Footer = () => {
             <ul className="space-y-2 text-sm">
               <li>
                 <button
-                  onClick={() => document.getElementById("about")?.scrollIntoView({ behavior: "smooth" })}
+                  onClick={() => scrollToSection("about")}
                   className="text-gray-400 hover:text-[#00d4aa] transition-colors"
                 >
                   About Us
                 </button>
               </li>
               <li>
-                <button
-                  onClick={() => document.getElementById("references")?.scrollIntoView({ behavior: "smooth" })}
+                <Link
+                  to="/projects"
                   className="text-gray-400 hover:text-[#00d4aa] transition-colors"
                 >
-                  References
-                </button>
+                  Projects
+                </Link>
               </li>
               <li>
                 <button
-                  onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
+                  onClick={() => scrollToSection("contact")}
                   className="text-gray-400 hover:text-[#00d4aa] transition-colors"
                 >
                   Contact
@@ -49,7 +70,7 @@ const Footer = () => {
               </li>
               <li>
                 <button
-                  onClick={() => document.getElementById("meeting-cube")?.scrollIntoView({ behavior: "smooth" })}
+                  onClick={() => scrollToSection("meeting-cube")}
                   className="text-gray-400 hover:text-[#00d4aa] transition-colors"
                 >
                   Meeting Cube
