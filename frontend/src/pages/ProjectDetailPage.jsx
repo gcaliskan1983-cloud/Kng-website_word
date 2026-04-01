@@ -5,7 +5,7 @@ import Footer from "../components/Footer";
 import { Button } from "../components/ui/button";
 import { Card, CardContent } from "../components/ui/card";
 import { Badge } from "../components/ui/badge";
-import { ArrowLeft, Calendar, MapPin, Users, Package, Wrench } from "lucide-react";
+import { ArrowLeft, Calendar, MapPin, Users, Package, Wrench, ChevronLeft, ChevronRight, X } from "lucide-react";
 import {
   Dialog,
   DialogContent,
@@ -244,6 +244,7 @@ const ProjectDetailPage = () => {
   const { projectId } = useParams();
   const navigate = useNavigate();
   const [selectedImage, setSelectedImage] = useState(null);
+  const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [scrolled, setScrolled] = useState(false);
 
   const project = projectsData[projectId];
@@ -255,6 +256,25 @@ const ProjectDetailPage = () => {
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const handleImageClick = (index) => {
+    setCurrentImageIndex(index);
+    setSelectedImage(project.images[index]);
+  };
+
+  const handleNextImage = (e) => {
+    if (e) e.stopPropagation();
+    const nextIndex = (currentImageIndex + 1) % project.images.length;
+    setCurrentImageIndex(nextIndex);
+    setSelectedImage(project.images[nextIndex]);
+  };
+
+  const handlePrevImage = (e) => {
+    if (e) e.stopPropagation();
+    const prevIndex = (currentImageIndex - 1 + project.images.length) % project.images.length;
+    setCurrentImageIndex(prevIndex);
+    setSelectedImage(project.images[prevIndex]);
+  };
 
   if (!project) {
     return (
@@ -465,7 +485,7 @@ const ProjectDetailPage = () => {
                   <div
                     key={index}
                     className="relative rounded-xl overflow-hidden shadow-lg group cursor-pointer"
-                    onClick={() => setSelectedImage(image)}
+                    onClick={() => handleImageClick(index)}
                   >
                     <img
                       src={image}
@@ -489,19 +509,52 @@ const ProjectDetailPage = () => {
         </div>
       </section>
 
-      {/* Image Modal */}
+      {/* Image Modal with Arrow Navigation */}
       <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
-        <DialogContent className="max-w-6xl max-h-[90vh] overflow-auto">
-          <DialogHeader>
-            <DialogTitle>{project.name} - Gallery</DialogTitle>
-          </DialogHeader>
+        <DialogContent className="max-w-6xl max-h-[90vh] overflow-hidden p-0 bg-black/95">
+          <button
+            onClick={() => setSelectedImage(null)}
+            className="absolute top-4 right-4 z-50 p-2 rounded-full bg-white/10 hover:bg-white/20 transition-colors"
+          >
+            <X className="text-white" size={24} />
+          </button>
+          
+          {selectedImage && project.images && project.images.length > 1 && (
+            <>
+              {/* Previous Arrow */}
+              <button
+                onClick={handlePrevImage}
+                className="absolute left-4 top-1/2 -translate-y-1/2 z-50 p-3 rounded-full bg-white/10 hover:bg-white/20 transition-colors backdrop-blur-sm"
+              >
+                <ChevronLeft className="text-white" size={32} />
+              </button>
+              
+              {/* Next Arrow */}
+              <button
+                onClick={handleNextImage}
+                className="absolute right-4 top-1/2 -translate-y-1/2 z-50 p-3 rounded-full bg-white/10 hover:bg-white/20 transition-colors backdrop-blur-sm"
+              >
+                <ChevronRight className="text-white" size={32} />
+              </button>
+            </>
+          )}
+          
           {selectedImage && (
-            <div className="flex items-center justify-center">
+            <div className="flex items-center justify-center min-h-[80vh] p-4">
               <img
                 src={selectedImage}
                 alt={project.name}
-                className="max-w-full max-h-[75vh] w-auto h-auto object-contain rounded-lg"
+                className="max-w-full max-h-[80vh] w-auto h-auto object-contain"
               />
+            </div>
+          )}
+          
+          {/* Image Counter */}
+          {project.images && project.images.length > 1 && (
+            <div className="absolute bottom-4 left-1/2 -translate-x-1/2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm">
+              <span className="text-white text-sm font-medium">
+                {currentImageIndex + 1} / {project.images.length}
+              </span>
             </div>
           )}
         </DialogContent>

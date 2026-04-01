@@ -9,65 +9,67 @@ import {
   DialogTitle,
 } from "./ui/dialog";
 import { ArrowRight } from "lucide-react";
+import { allProjectsData } from "../data/projectsData";
 
+// Use actual projects from projectsData
 const projects = [
   {
     id: "dior",
     name: "Dior",
-    title: "Dior – Elegance on Time.",
-    description: "Luxurious spatial concept for temporary brand presence.",
-    category: "luxury",
-    image: "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0987.jpg",
-    details: "Custom furniture and elegant design for Dior's pop-up stores across Europe. Premium materials and sophisticated lighting create an unforgettable luxury experience.",
+    title: "Dior – Luxury Beauty Pop-Up",
+    description: "Elegant retail experience with curved wooden design.",
+    category: "fashion",
+    image: allProjectsData.fashion.find(p => p.id === "dior")?.image || "",
+    details: "Custom furniture and elegant design for Dior's beauty pop-ups. Premium materials and sophisticated lighting create an unforgettable luxury experience.",
   },
   {
     id: "ugg",
     name: "UGG",
-    title: "UGG – Comfort Redefined.",
-    description: "Modern retail display solutions for premium footwear.",
+    title: "UGG – Urban Pop-Up Experience",
+    description: "Bold retail installation with vibrant colors.",
     category: "retail",
-    image: "https://kng-visual.de/wp-content/uploads/2025/04/ugg-1024x669.jpeg",
-    details: "Innovative display solutions with integrated seating areas and natural materials that showcase UGG's premium footwear collection.",
+    image: allProjectsData.retail.find(p => p.id === "ugg")?.image || "",
+    details: "Innovative pop-up installation with neon colors and modular display systems that showcase UGG's contemporary style.",
   },
   {
-    id: "gant",
-    name: "Gant",
-    title: "Gant – Timeless Style.",
-    description: "Shop-in-shop concept for classic fashion brand.",
-    category: "fashion",
-    image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-gallery-4-768x675.jpg",
-    details: "Sophisticated shop-in-shop system embodying Gant's American heritage with clean lines and quality materials.",
-  },
-  {
-    id: "tilbury",
-    name: "Tilbury",
-    title: "Charlotte Tilbury – Beauty Elevated.",
-    description: "Elegant display furniture for cosmetics retail.",
+    id: "sensai",
+    name: "Sensai",
+    title: "Sensai – Luxury Beauty Sanctuary",
+    description: "Premium displays for Japanese cosmetics.",
     category: "beauty",
-    image: "https://kng-visual.de/wp-content/uploads/2025/03/IMG_0990-768x519.jpg",
-    details: "Luxurious display units with integrated lighting and mirror elements for Charlotte Tilbury's premium beauty products.",
+    image: allProjectsData.retail.find(p => p.id === "sensai")?.image || "",
+    details: "Refined retail displays with 'LIFT INTO BEAUTY' branding and illuminated white counters for Sensai's premium skincare.",
   },
   {
     id: "lindt",
     name: "Lindt",
-    title: "Lindt – Sweet Experiences.",
-    description: "Custom displays for premium chocolate presentation.",
+    title: "Lindt – Premium Chocolate Excellence",
+    description: "Luxury retail displays for Swiss chocolate.",
     category: "food",
-    image: "https://kng-visual.de/wp-content/uploads/2025/03/lindt7-768x428.jpg",
-    details: "Elegant display solutions with temperature-controlled cases and LED lighting for Lindt's premium chocolates.",
+    image: allProjectsData.fb.find(p => p.id === "lindt")?.image || "",
+    details: "Premium retail displays with gold accents and multi-tiered presentation for Lindt's chocolate collections.",
   },
   {
     id: "hugoboss",
     name: "Hugo Boss",
-    title: "Hugo Boss – Sophisticated Spaces.",
-    description: "Premium retail furniture for luxury fashion.",
+    title: "Hugo Boss – Sophisticated Retail",
+    description: "Premium window displays and installations.",
     category: "fashion",
-    image: "https://kng-visual.de/wp-content/uploads/2025/03/kng-bildgallery-4-768x670.jpg",
-    details: "High-end retail furniture with clean lines and premium materials for Hugo Boss flagship stores.",
+    image: allProjectsData.fashion.find(p => p.id === "hugoboss")?.image || "",
+    details: "Striking window displays and fragrance installations with bold geometric branding for Hugo Boss.",
+  },
+  {
+    id: "vfb",
+    name: "VfB Stuttgart",
+    title: "MHP Arena – Stadium Renovation",
+    description: "Complete stadium interior furnishing.",
+    category: "sports",
+    image: allProjectsData.sports.find(p => p.id === "vfb")?.image || "",
+    details: "Professional locker rooms, VIP lounges with undulating canopy, and gastronomy areas for VfB Stuttgart's MHP Arena.",
   },
 ];
 
-const categories = ["All", "Dior", "UGG", "VFB", "GANT", "Tilbury", "Lindt"];
+const categories = ["All", "Dior", "UGG", "Sensai", "VFB", "Lindt", "Hugo Boss"];
 
 const ProjectsGallery = () => {
   const navigate = useNavigate();
@@ -143,10 +145,10 @@ const ProjectsGallery = () => {
         {/* View All Button */}
         <div className="text-center mt-12">
           <Button
-            onClick={() => navigate("/references")}
+            onClick={() => navigate("/projects")}
             className="bg-[#00d4aa] hover:bg-[#00c199] text-white text-lg px-8 py-6"
           >
-            View All References
+            View All Projects
             <ArrowRight className="ml-2" size={20} />
           </Button>
         </div>
