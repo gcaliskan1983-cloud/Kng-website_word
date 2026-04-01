@@ -463,13 +463,7 @@ const ProjectDetailPage = () => {
                   </p>
                   <Button
                     onClick={() => {
-                      navigate("/");
-                      setTimeout(() => {
-                        const contactSection = document.getElementById("contact");
-                        if (contactSection) {
-                          contactSection.scrollIntoView({ behavior: "smooth" });
-                        }
-                      }, 300);
+                      window.location.href = "/#contact";
                     }}
                     className="w-full bg-[#00d4aa] hover:bg-[#00c199] text-white"
                   >
