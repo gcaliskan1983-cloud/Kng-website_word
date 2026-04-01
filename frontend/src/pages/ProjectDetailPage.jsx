@@ -327,7 +327,7 @@ const ProjectDetailPage = () => {
               <img
                 src={project.images[0]}
                 alt={project.name}
-                className="w-full h-[600px] object-cover group-hover:scale-105 transition-transform duration-500"
+                className="w-full max-h-[600px] object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </div>
@@ -491,16 +491,18 @@ const ProjectDetailPage = () => {
 
       {/* Image Modal */}
       <Dialog open={!!selectedImage} onOpenChange={() => setSelectedImage(null)}>
-        <DialogContent className="max-w-5xl">
+        <DialogContent className="max-w-6xl max-h-[90vh] overflow-auto">
           <DialogHeader>
             <DialogTitle>{project.name} - Gallery</DialogTitle>
           </DialogHeader>
           {selectedImage && (
-            <img
-              src={selectedImage}
-              alt={project.name}
-              className="w-full h-auto rounded-lg"
-            />
+            <div className="flex items-center justify-center">
+              <img
+                src={selectedImage}
+                alt={project.name}
+                className="max-w-full max-h-[75vh] w-auto h-auto object-contain rounded-lg"
+              />
+            </div>
           )}
         </DialogContent>
       </Dialog>
