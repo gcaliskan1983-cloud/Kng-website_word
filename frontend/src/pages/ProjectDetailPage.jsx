@@ -462,7 +462,15 @@ const ProjectDetailPage = () => {
                     Let's discuss how we can bring your retail vision to life.
                   </p>
                   <Button
-                    onClick={() => navigate("/#contact")}
+                    onClick={() => {
+                      navigate("/");
+                      setTimeout(() => {
+                        const contactSection = document.getElementById("contact");
+                        if (contactSection) {
+                          contactSection.scrollIntoView({ behavior: "smooth" });
+                        }
+                      }, 300);
+                    }}
                     className="w-full bg-[#00d4aa] hover:bg-[#00c199] text-white"
                   >
                     Get In Touch
