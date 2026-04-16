@@ -1,0 +1,17 @@
+# RewriteEngine On
+RewriteBase /api/
+
+# Contact endpoint
+RewriteRule ^contact$ contact.php [L]
+
+# Admin endpoints
+RewriteRule ^admin/login$ admin/login.php [L]
+RewriteRule ^admin/inquiries$ admin/inquiries.php [L]
+RewriteRule ^admin/stats$ admin/stats.php [L]
+RewriteRule ^admin/inquiries/([a-zA-Z0-9\-]+)$ admin/inquiry.php [L]
+
+# Status endpoint
+RewriteRule ^status$ status.php [L]
+
+# Root endpoint
+RewriteRule ^$ index.php [L]
